@@ -1,0 +1,1102 @@
+[
+ {
+  "bundle": "arcx2-object-centric-2026-12-02",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001659",
+  "sealed_at": "2026-12-02T22:50:29Z",
+  "sealed_merkle_root": "39b9fb08c1c11740e00a9e344454b27157af83a9491a836ef47570734d0f875a",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/arcx2-object-centric-2026-12-02/"
+ },
+ {
+  "bundle": "rsi-depth-2c-hybrid-smooth-nonsmooth-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001578",
+  "sealed_at": "2026-12-01T17:17:09Z",
+  "sealed_merkle_root": "cbd0fdf6e2b8cda44f61ad8b48cc70c84a9e83b6f2601886a6d63bced55137e9",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/rsi-depth-2c-hybrid-smooth-nonsmooth-2026-12-01/"
+ },
+ {
+  "bundle": "clt-2b-residual-gate-transfer-2026-12-01",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000001577",
+  "sealed_at": "2026-12-01T17:16:07Z",
+  "sealed_merkle_root": "4f54f11638f7b018f997312f0c070e31f893d8f9c999e3f9ed07f365b4f294c4",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/clt-2b-residual-gate-transfer-2026-12-01/"
+ },
+ {
+  "bundle": "lex3-fidelity-falsification-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001574",
+  "sealed_at": "2026-12-01T17:13:00Z",
+  "sealed_merkle_root": "7cb96859451fd26ba50fe3469caba2411206bd1254d04a828ebe8524a653e178",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/lex3-fidelity-falsification-2026-12-01/"
+ },
+ {
+  "bundle": "rca1-root-cause-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001572",
+  "sealed_at": "2026-12-01T16:15:52Z",
+  "sealed_merkle_root": "87797d5e5312c742a7297260270ca14746ca450dae9756691b21935b47b2f563",
+  "current_root_matches_seal": true,
+  "files": 9,
+  "live_url": "https://clawx.click/evidence/rca1-root-cause-2026-12-01/"
+ },
+ {
+  "bundle": "lve12-frontier-acquisition-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001571",
+  "sealed_at": "2026-12-01T16:13:55Z",
+  "sealed_merkle_root": "059a0ac04b80a3fe57f8af5cbdfd52ebc587f18e9906554de0134e31d64069a3",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/lve12-frontier-acquisition-2026-12-01/"
+ },
+ {
+  "bundle": "repro-kits-omega-inf2-2026-12-01",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000001570",
+  "sealed_at": "2026-12-01T16:12:49Z",
+  "sealed_merkle_root": "93ccab98b8c9c57a562d34d8b19327dcad0fed738372ec2af58ed571c796b744",
+  "current_root_matches_seal": true,
+  "files": 7,
+  "live_url": "https://clawx.click/evidence/repro-kits-omega-inf2-2026-12-01/"
+ },
+ {
+  "bundle": "model-rsi-1b-real-llm-discovery-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001568",
+  "sealed_at": "2026-12-01T16:10:09Z",
+  "sealed_merkle_root": "89525e4bd2e1b05ea0bf9f22c685d9cd16ef0820a473103cae22941d45134d2f",
+  "current_root_matches_seal": true,
+  "files": 12,
+  "live_url": "https://clawx.click/evidence/model-rsi-1b-real-llm-discovery-2026-12-01/"
+ },
+ {
+  "bundle": "model-rsi-1-real-llm-discovery-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001567",
+  "sealed_at": "2026-12-01T16:08:50Z",
+  "sealed_merkle_root": "a4ad92f9d6a1dc85c1d639728b1d91ea1176901724b816092cd713120d3550f5",
+  "current_root_matches_seal": true,
+  "files": 12,
+  "live_url": "https://clawx.click/evidence/model-rsi-1-real-llm-discovery-2026-12-01/"
+ },
+ {
+  "bundle": "rwt-1-real-world-transfer-2026-12-01",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000001566",
+  "sealed_at": "2026-12-01T16:07:29Z",
+  "sealed_merkle_root": "48198153b9cf4005514f98e2ceea2c19047fc397e95e076c527f1f1595c79855",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/rwt-1-real-world-transfer-2026-12-01/"
+ },
+ {
+  "bundle": "k3-2-identifiability-breakthrough-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001562",
+  "sealed_at": "2026-12-01T16:03:21Z",
+  "sealed_merkle_root": "db4350150e48a05741e323799ec6b8779f683c17c002aa37a16df0bd7a05a51a",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/k3-2-identifiability-breakthrough-2026-12-01/"
+ },
+ {
+  "bundle": "sml-2-superorganism-loop-efficiency-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001561",
+  "sealed_at": "2026-12-01T16:01:47Z",
+  "sealed_merkle_root": "badd269abbca39e089473ec1bba6c0df482b54275cdcee54ab202273c06ceb3c",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/sml-2-superorganism-loop-efficiency-2026-12-01/"
+ },
+ {
+  "bundle": "rca-rsi-failure-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001560",
+  "sealed_at": "2026-12-01T16:01:04Z",
+  "sealed_merkle_root": "e777036987c2f1c9ccde615765febe0350904ec038590614863adb5686d51629",
+  "current_root_matches_seal": true,
+  "files": 7,
+  "live_url": "https://clawx.click/evidence/rca-rsi-failure-2026-12-01/"
+ },
+ {
+  "bundle": "clt-2-open-world-cross-lineage-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001559",
+  "sealed_at": "2026-12-01T16:00:18Z",
+  "sealed_merkle_root": "daeb7fe447d22f5531ccdd8259da4748048dfdb894e8d0055d2790468cdf35d9",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/clt-2-open-world-cross-lineage-2026-12-01/"
+ },
+ {
+  "bundle": "ror3-protocol-ablation-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001558",
+  "sealed_at": "2026-12-01T15:59:36Z",
+  "sealed_merkle_root": "240cd41e3f36016877d6809e0417ee1a8ed0bc5bcf62b83bdb437e2ef8ae4eaf",
+  "current_root_matches_seal": true,
+  "files": 10,
+  "live_url": "https://clawx.click/evidence/ror3-protocol-ablation-2026-12-01/"
+ },
+ {
+  "bundle": "mal-2-auto-mechanism-discovery-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001556",
+  "sealed_at": "2026-12-01T15:58:50Z",
+  "sealed_merkle_root": "380015c783eed378202b7bea456b12d7fc8bb43c42f7df3cc0d1e3319f1df669",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/mal-2-auto-mechanism-discovery-2026-12-01/"
+ },
+ {
+  "bundle": "rsi-rungs-2b-validated-rungs-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001555",
+  "sealed_at": "2026-12-01T15:57:31Z",
+  "sealed_merkle_root": "7d39ec587e55ab802692d0d21074b2cb1fc12f1baac9026567d0e9aef5a92d8a",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/rsi-rungs-2b-validated-rungs-2026-12-01/"
+ },
+ {
+  "bundle": "lve11-operator-supply-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001552",
+  "sealed_at": "2026-12-01T15:55:08Z",
+  "sealed_merkle_root": "d8c5c5ed8485594351dc98a71faf6e2c667e5ea1d40f942f71f652d0cafb4e8b",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/lve11-operator-supply-2026-12-01/"
+ },
+ {
+  "bundle": "ler3-level-e-docket-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001548",
+  "sealed_at": "2026-12-01T15:50:35Z",
+  "sealed_merkle_root": "6d5071b814ec44ef7fd33248bd466ce72251099507b3a12b24c549848876be9f",
+  "current_root_matches_seal": true,
+  "files": 9,
+  "live_url": "https://clawx.click/evidence/ler3-level-e-docket-2026-12-01/"
+ },
+ {
+  "bundle": "arcx-color-role-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001546",
+  "sealed_at": "2026-12-01T15:43:27Z",
+  "sealed_merkle_root": "437c2be185bebe822582379cce946735d0ebc4149f72b8dbb9350e54ef97d89c",
+  "current_root_matches_seal": true,
+  "files": 12,
+  "live_url": "https://clawx.click/evidence/arcx-color-role-2026-12-01/"
+ },
+ {
+  "bundle": "lve10-gate-calibration-2026-12-01",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000001545",
+  "sealed_at": "2026-12-01T15:27:23Z",
+  "sealed_merkle_root": "641e3b67cca4c6b69837533803d6f35e73aea4fafe5da31395448f30dc4b43c2",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/lve10-gate-calibration-2026-12-01/"
+ },
+ {
+  "bundle": "ror2-third-visit-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001543",
+  "sealed_at": "2026-12-01T15:24:58Z",
+  "sealed_merkle_root": "f2b2cb44e3dec7b12486d6b16538bc4e6c74485ddc0ca8a0b6374b219743b6f9",
+  "current_root_matches_seal": true,
+  "files": 10,
+  "live_url": "https://clawx.click/evidence/ror2-third-visit-2026-12-01/"
+ },
+ {
+  "bundle": "ler2-cost-of-discovery-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001539",
+  "sealed_at": "2026-12-01T15:12:22Z",
+  "sealed_merkle_root": "95fd23324921ae0c32eceaf423f04fd2a0162e552534cc4d21d0b1060127f252",
+  "current_root_matches_seal": true,
+  "files": 12,
+  "live_url": "https://clawx.click/evidence/ler2-cost-of-discovery-2026-12-01/"
+ },
+ {
+  "bundle": "lve9-compounding-process-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001537",
+  "sealed_at": "2026-12-01T14:56:14Z",
+  "sealed_merkle_root": "28cab7695d4760175fcb6c344d8eee9140301aa539b9b5183e623dca22228072",
+  "current_root_matches_seal": true,
+  "files": 12,
+  "live_url": "https://clawx.click/evidence/lve9-compounding-process-2026-12-01/"
+ },
+ {
+  "bundle": "ror1-research-organism-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001536",
+  "sealed_at": "2026-12-01T14:53:34Z",
+  "sealed_merkle_root": "94ec4086f9c6d161b76ae18be6d88c3df5189884260ba479f295e1d033fbb956",
+  "current_root_matches_seal": true,
+  "files": 10,
+  "live_url": "https://clawx.click/evidence/ror1-research-organism-2026-12-01/"
+ },
+ {
+  "bundle": "ler1-level-e-replication-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001534",
+  "sealed_at": "2026-12-01T14:42:42Z",
+  "sealed_merkle_root": "e5aed052387ffa7165adaff0c474bd29f3e1b32de19aeb1312f25362226038d6",
+  "current_root_matches_seal": true,
+  "files": 12,
+  "live_url": "https://clawx.click/evidence/ler1-level-e-replication-2026-12-01/"
+ },
+ {
+  "bundle": "lex1-recursive-process-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001533",
+  "sealed_at": "2026-12-01T14:22:04Z",
+  "sealed_merkle_root": "ac0c1cbc80cf4c7352441e2ddad2921c71df2a82502e90653952ebfe3d15d8df",
+  "current_root_matches_seal": true,
+  "files": 15,
+  "live_url": "https://clawx.click/evidence/lex1-recursive-process-2026-12-01/"
+ },
+ {
+  "bundle": "rde-1-recursive-discovery-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001529",
+  "sealed_at": "2026-12-01T12:26:23Z",
+  "sealed_merkle_root": "c95553035bf9e928bbdaa8421fd2ae858216a66c721f347a297273aa9f580613",
+  "current_root_matches_seal": true,
+  "files": 16,
+  "live_url": "https://clawx.click/evidence/rde-1-recursive-discovery-2026-12-01/"
+ },
+ {
+  "bundle": "vista-1-search-prior-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001526",
+  "sealed_at": "2026-12-01T11:19:51Z",
+  "sealed_merkle_root": "f3551ec498476916c55dc90ed40baa83a0dcc5c8be26ce7ca0cbc3f05ae072fa",
+  "current_root_matches_seal": true,
+  "files": 12,
+  "live_url": "https://clawx.click/evidence/vista-1-search-prior-2026-12-01/"
+ },
+ {
+  "bundle": "lve8-grammar-level-e-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001511",
+  "sealed_at": "2026-12-01T03:39:00Z",
+  "sealed_merkle_root": "3885a3daf6e12985b081be889f954f3cf1d6579497d7fb9f6a160edb64e10c1f",
+  "current_root_matches_seal": true,
+  "files": 6,
+  "live_url": "https://clawx.click/evidence/lve8-grammar-level-e-2026-12-01/"
+ },
+ {
+  "bundle": "lve7-nonfixed-level-e-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001507",
+  "sealed_at": "2026-12-01T03:07:28Z",
+  "sealed_merkle_root": "c2d7cb65d005f7b13825301c29f5d676969c95776f0777b3216f6ecf0de5058a",
+  "current_root_matches_seal": true,
+  "files": 6,
+  "live_url": "https://clawx.click/evidence/lve7-nonfixed-level-e-2026-12-01/"
+ },
+ {
+  "bundle": "rsi-evidence-audit-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001495",
+  "sealed_at": "2026-12-01T02:21:34Z",
+  "sealed_merkle_root": "e51f9784332f60860ef77f4523fae8c6cda76d337c12562a3b45f2d5ea41b35d",
+  "current_root_matches_seal": true,
+  "files": 5,
+  "live_url": "https://clawx.click/evidence/rsi-evidence-audit-2026-12-01/"
+ },
+ {
+  "bundle": "rsi-rl2d-powered-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001493",
+  "sealed_at": "2026-12-01T02:17:59Z",
+  "sealed_merkle_root": "4689d7ea0b776bba4a4be95b410f7b199158c85781d0ebaea38139a416033ab0",
+  "current_root_matches_seal": true,
+  "files": 6,
+  "live_url": "https://clawx.click/evidence/rsi-rl2d-powered-2026-12-01/"
+ },
+ {
+  "bundle": "rl2d-powered-rep2-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001483",
+  "sealed_at": "2026-12-01T01:55:43Z",
+  "sealed_merkle_root": "01a6025f4c4bc6db83ba97d499f3088132816b54fea11653f51543eb29340be4",
+  "current_root_matches_seal": true,
+  "files": 10,
+  "live_url": "https://clawx.click/evidence/rl2d-powered-rep2-2026-12-01/"
+ },
+ {
+  "bundle": "rl2d-powered-replication-2026-12-01",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000001377",
+  "sealed_at": "2026-12-01T01:49:49Z",
+  "sealed_merkle_root": "4c98f075d1261d3758ec766816ebce88ef68f4b0c390f7a4f442ce76f07fe712",
+  "current_root_matches_seal": true,
+  "files": 6,
+  "live_url": "https://clawx.click/evidence/rl2d-powered-replication-2026-12-01/"
+ },
+ {
+  "bundle": "lrl-lineage-relay-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001365",
+  "sealed_at": "2026-12-01T01:44:35Z",
+  "sealed_merkle_root": "fbd56a2e7035e17be74cc834e3c0261f454b1f89c2bf0fe4e72c590b5a1f9df7",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/lrl-lineage-relay-2026-12-01/"
+ },
+ {
+  "bundle": "gfs-algebraic-improver-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001350",
+  "sealed_at": "2026-12-01T01:34:04Z",
+  "sealed_merkle_root": "85858907655c92367a42c13d8dc0ad31619ee067390055aa8305a242102c7f60",
+  "current_root_matches_seal": true,
+  "files": 6,
+  "live_url": "https://clawx.click/evidence/gfs-algebraic-improver-2026-12-01/"
+ },
+ {
+  "bundle": "rsi-k3-oracle-budget-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001349",
+  "sealed_at": "2026-12-01T01:34:03Z",
+  "sealed_merkle_root": "c03409bc226473055ca0e1225b937fd98ff6fb25472167431b03b8f93d6a4183",
+  "current_root_matches_seal": true,
+  "files": 7,
+  "live_url": "https://clawx.click/evidence/rsi-k3-oracle-budget-2026-12-01/"
+ },
+ {
+  "bundle": "rsi-gen-phase2-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001348",
+  "sealed_at": "2026-12-01T01:31:24Z",
+  "sealed_merkle_root": "e0f1b4880bb31f0a6dd2f0ee71fbbcde3eeeb3a818acae4488df175ec9de465b",
+  "current_root_matches_seal": true,
+  "files": 12,
+  "live_url": "https://clawx.click/evidence/rsi-gen-phase2-2026-12-01/"
+ },
+ {
+  "bundle": "mal-mechanism-library-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001345",
+  "sealed_at": "2026-12-01T01:27:16Z",
+  "sealed_merkle_root": "d265026b2252b11a1e7c6e24e01de5efde8bfc60c13393920e5701ea93622e0e",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/mal-mechanism-library-2026-12-01/"
+ },
+ {
+  "bundle": "rsi-k3-exhaustive-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001343",
+  "sealed_at": "2026-12-01T01:24:31Z",
+  "sealed_merkle_root": "6077c588a43ccaedec17ca917af0db1458eda66c281d73c224ca07ca23581ecb",
+  "current_root_matches_seal": true,
+  "files": 7,
+  "live_url": "https://clawx.click/evidence/rsi-k3-exhaustive-2026-12-01/"
+ },
+ {
+  "bundle": "clt-cross-lineage-transfer-2026-11-30",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001342",
+  "sealed_at": "2026-12-01T01:19:32Z",
+  "sealed_merkle_root": "bf01e5906d48dd292336cf4bf32ad40949dfc64fe36760590150bf13bb12beba",
+  "current_root_matches_seal": true,
+  "files": 10,
+  "live_url": "https://clawx.click/evidence/clt-cross-lineage-transfer-2026-11-30/"
+ },
+ {
+  "bundle": "rsi-depth-k3-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001341",
+  "sealed_at": "2026-12-01T01:13:15Z",
+  "sealed_merkle_root": "7b2915b59d3437e76b19f24eab6952ffb9812018db9a4ad1ec455356d687285d",
+  "current_root_matches_seal": true,
+  "files": 7,
+  "live_url": "https://clawx.click/evidence/rsi-depth-k3-2026-12-01/"
+ },
+ {
+  "bundle": "sml-superorganism-loop-2026-11-30",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001339",
+  "sealed_at": "2026-12-01T01:10:32Z",
+  "sealed_merkle_root": "1a7562551390054b303ceababe9b1d875051dd02bfb37c036a43fa5460ca526b",
+  "current_root_matches_seal": true,
+  "files": 6,
+  "live_url": "https://clawx.click/evidence/sml-superorganism-loop-2026-11-30/"
+ },
+ {
+  "bundle": "rdl-depth-ladder-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001338",
+  "sealed_at": "2026-12-01T01:06:35Z",
+  "sealed_merkle_root": "522fc857174db516aab6ce8fe8df380b340e34de4b6f107a184f57ee15c12f04",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/rdl-depth-ladder-2026-12-01/"
+ },
+ {
+  "bundle": "rsi-r6-label-budget-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001337",
+  "sealed_at": "2026-12-01T01:03:42Z",
+  "sealed_merkle_root": "92a8460cfe9d63d7cde7005e89f5e1d8850b97539660c03b575a0d970cb6288a",
+  "current_root_matches_seal": true,
+  "files": 7,
+  "live_url": "https://clawx.click/evidence/rsi-r6-label-budget-2026-12-01/"
+ },
+ {
+  "bundle": "rsi-depth-100-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001336",
+  "sealed_at": "2026-12-01T01:03:10Z",
+  "sealed_merkle_root": "c0237d4b0e7a293a8cc37665f2d32b0ffa1569ec48b6e17a2211fe78434639c1",
+  "current_root_matches_seal": true,
+  "files": 12,
+  "live_url": "https://clawx.click/evidence/rsi-depth-100-2026-12-01/"
+ },
+ {
+  "bundle": "mgt-materiality-gate-2026-12-01",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000001333",
+  "sealed_at": "2026-12-01T00:49:09Z",
+  "sealed_merkle_root": "1857583a4e063630efeb50f79c1f0372c0123c0941bc7fdb1d250dcd0219f7b6",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/mgt-materiality-gate-2026-12-01/"
+ },
+ {
+  "bundle": "rsi-r6-evidence-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001326",
+  "sealed_at": "2026-12-01T00:33:13Z",
+  "sealed_merkle_root": "4fe14e97969d7cc609c37386dd2ede54d9b3b0bac3a4dde3e1fae47a67654998",
+  "current_root_matches_seal": true,
+  "files": 8,
+  "live_url": "https://clawx.click/evidence/rsi-r6-evidence-2026-12-01/"
+ },
+ {
+  "bundle": "xir-clean-room-replication-2026-11-30",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000001325",
+  "sealed_at": "2026-12-01T00:31:43Z",
+  "sealed_merkle_root": "2822c1dba89b8b98b87cd17286ef2d8c569f064c30bf6c7721bfcf4aa7d4d656",
+  "current_root_matches_seal": true,
+  "files": 10,
+  "live_url": "https://clawx.click/evidence/xir-clean-room-replication-2026-11-30/"
+ },
+ {
+  "bundle": "rsi-rung6-mechanistic-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001324",
+  "sealed_at": "2026-12-01T00:11:51Z",
+  "sealed_merkle_root": "0809422975fcff757a44ebf600194882475de01ec4c97f6ce27ec67d7ad6beff",
+  "current_root_matches_seal": true,
+  "files": 8,
+  "live_url": "https://clawx.click/evidence/rsi-rung6-mechanistic-2026-12-01/"
+ },
+ {
+  "bundle": "rsi-twelfth-independent-2026-12-01",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001323",
+  "sealed_at": "2026-12-01T00:02:00Z",
+  "sealed_merkle_root": "87b21c268083a4796163924f49b50458a408bc52c872772982b4fff685b12aef",
+  "current_root_matches_seal": true,
+  "files": 9,
+  "live_url": "https://clawx.click/evidence/rsi-twelfth-independent-2026-12-01/"
+ },
+ {
+  "bundle": "rsi-twelfth-rung-2026-11-30",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001322",
+  "sealed_at": "2026-12-01T00:01:37Z",
+  "sealed_merkle_root": "e3ee16eae0491f1ee23ccae1379ad935d1b49e2a40ab784c0c4a9179088f3a9e",
+  "current_root_matches_seal": true,
+  "files": 10,
+  "live_url": "https://clawx.click/evidence/rsi-twelfth-rung-2026-11-30/"
+ },
+ {
+  "bundle": "rse-representation-expansion-2026-11-30",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001321",
+  "sealed_at": "2026-11-30T23:51:33Z",
+  "sealed_merkle_root": "43c5bc6d36e5c30a23cb944e4996a831b5eb67f4bfd62b01a9ce6ecd05c037e2",
+  "current_root_matches_seal": true,
+  "files": 12,
+  "live_url": "https://clawx.click/evidence/rse-representation-expansion-2026-11-30/"
+ },
+ {
+  "bundle": "rsi-ninth-rung-2026-11-30",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001320",
+  "sealed_at": "2026-11-30T23:51:06Z",
+  "sealed_merkle_root": "23e9d3dbf8f19eccaf57b40877b8f1e522f500bf28ce036c21a1f21fec0c4e5a",
+  "current_root_matches_seal": true,
+  "files": 10,
+  "live_url": "https://clawx.click/evidence/rsi-ninth-rung-2026-11-30/"
+ },
+ {
+  "bundle": "rsi-rungs-sixth-2026-11-30",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001318",
+  "sealed_at": "2026-11-30T23:48:21Z",
+  "sealed_merkle_root": "15471f6ba502d98e7abfcf82072c0520b525f1708ed3e95d02664de96a2420ca",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/rsi-rungs-sixth-2026-11-30/"
+ },
+ {
+  "bundle": "rsi-alphabet-expansion-2026-11-30",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001315",
+  "sealed_at": "2026-11-30T23:35:15Z",
+  "sealed_merkle_root": "7021d0c29477075eb4de3b34eb1cd46fd87f0d714c86d40ec38097fb10393916\\n",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/rsi-alphabet-expansion-2026-11-30/"
+ },
+ {
+  "bundle": "rsi-ascent-fifth-rung-2026-11-30",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001313",
+  "sealed_at": "2026-11-30T23:19:13Z",
+  "sealed_merkle_root": "f255bc2fd34477721697e583419d2ab2a93fe282c4babadaf6c08207a56aec25",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/rsi-ascent-fifth-rung-2026-11-30/"
+ },
+ {
+  "bundle": "rbl-repeated-block-2026-11-30",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001257",
+  "sealed_at": "2026-11-30T20:46:47Z",
+  "sealed_merkle_root": "69c7ca20db37ded577dc3e338077d5331c747155fbc4c566bafb463e5114ab6f",
+  "current_root_matches_seal": true,
+  "files": 10,
+  "live_url": "https://clawx.click/evidence/rbl-repeated-block-2026-11-30/"
+ },
+ {
+  "bundle": "pwr-block-budget-2026-11-30",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000001069",
+  "sealed_at": "2026-11-30T18:08:27Z",
+  "sealed_merkle_root": "6b75a636d0403de15f54a31d702ed13d4f0d859dfd1a87c31de1fb0cb31b9ba6",
+  "current_root_matches_seal": true,
+  "files": 9,
+  "live_url": "https://clawx.click/evidence/pwr-block-budget-2026-11-30/"
+ },
+ {
+  "bundle": "hpx-operator-headroom-2026-11-30",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001036",
+  "sealed_at": "2026-11-30T17:06:50Z",
+  "sealed_merkle_root": "4b522cabb85ee1f49a50d3f5419372e16db21131af7693bc35bdfde0cec5ad41",
+  "current_root_matches_seal": true,
+  "files": 10,
+  "live_url": "https://clawx.click/evidence/hpx-operator-headroom-2026-11-30/"
+ },
+ {
+  "bundle": "rtr-waste-router-2026-11-30",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001033",
+  "sealed_at": "2026-11-30T16:23:24Z",
+  "sealed_merkle_root": "f26ca9921da99ef4ec7f995febe6869ddfa92801506ba0aa635027ce6d43f336",
+  "current_root_matches_seal": true,
+  "files": 10,
+  "live_url": "https://clawx.click/evidence/rtr-waste-router-2026-11-30/"
+ },
+ {
+  "bundle": "rsib-powered-meta-2026-11-30",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001008",
+  "sealed_at": "2026-11-30T10:30:22Z",
+  "sealed_merkle_root": "ff1d0cf7922b2dd1535b81584f1a8d8a23494b101415744f47ba9f55ebc3f79f",
+  "current_root_matches_seal": true,
+  "files": 4,
+  "live_url": "https://clawx.click/evidence/rsib-powered-meta-2026-11-30/"
+ },
+ {
+  "bundle": "review-packet-cladder-lev2-2026-11-30",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001005",
+  "sealed_at": "2026-11-30T10:14:18Z",
+  "sealed_merkle_root": "ad878478076388ca65e6ac7e49f3e3c4a700a7a1dd09613e2e8d3d4e004bbd3c",
+  "current_root_matches_seal": true,
+  "files": 23,
+  "live_url": "https://clawx.click/evidence/review-packet-cladder-lev2-2026-11-30/"
+ },
+ {
+  "bundle": "cladder-full-1-2026-11-30",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000001000",
+  "sealed_at": "2026-11-30T08:52:41Z",
+  "sealed_merkle_root": "22d717ed2acb1335bc469ff0c3d7e4313e559d291cd4d6b3530ee8684ddb4976",
+  "current_root_matches_seal": true,
+  "files": 9,
+  "live_url": "https://clawx.click/evidence/cladder-full-1-2026-11-30/"
+ },
+ {
+  "bundle": "p16-real-traffic-ap-2026-11-30",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000986",
+  "sealed_at": "2026-11-30T01:08:17Z",
+  "sealed_merkle_root": "b7a3b96c20c66e21d04ac5ba25aa29769c9a9c712f5cfa23a244513c378caf5b",
+  "current_root_matches_seal": true,
+  "files": 5,
+  "live_url": "https://clawx.click/evidence/p16-real-traffic-ap-2026-11-30/"
+ },
+ {
+  "bundle": "p17-real-traffic-graded-2026-11-30",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000985",
+  "sealed_at": "2026-11-30T01:07:18Z",
+  "sealed_merkle_root": "42238949fd420f1796124bac071b8e3b035c03f2530f6283e89c3ba123bace51",
+  "current_root_matches_seal": true,
+  "files": 5,
+  "live_url": "https://clawx.click/evidence/p17-real-traffic-graded-2026-11-30/"
+ },
+ {
+  "bundle": "eg-docket-2026-11-30",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000983",
+  "sealed_at": "2026-11-30T00:19:03Z",
+  "sealed_merkle_root": "11a460b14b0218e519e32d3b26918d147c3dc1b7121908a0a2b2b3c949112622",
+  "current_root_matches_seal": true,
+  "files": 8,
+  "live_url": "https://clawx.click/evidence/eg-docket-2026-11-30/"
+ },
+ {
+  "bundle": "mod1-model-primitive-invention-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000982",
+  "sealed_at": "2026-11-30T00:08:43Z",
+  "sealed_merkle_root": "ed19ca51aae4bb538ce4d9fed23353f079d44618d0efc914fe20a7b02a2f4ddc",
+  "current_root_matches_seal": true,
+  "files": 10,
+  "live_url": "https://clawx.click/evidence/mod1-model-primitive-invention-2026-11-29/"
+ },
+ {
+  "bundle": "mod1c-heldout-family-hint-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000981",
+  "sealed_at": "2026-11-29T23:59:52Z",
+  "sealed_merkle_root": "98129deb2c3afe57b7f8fd4da97de75a3e00f85abd7e462a6f8aacec66c20587",
+  "current_root_matches_seal": true,
+  "files": 9,
+  "live_url": "https://clawx.click/evidence/mod1c-heldout-family-hint-2026-11-29/"
+ },
+ {
+  "bundle": "mod1b-heldout-family-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000979",
+  "sealed_at": "2026-11-29T23:55:11Z",
+  "sealed_merkle_root": "e3e09035c23ee7a0a67f2524bdeeebe86db9db2c603320452fa83dd0bfe945de",
+  "current_root_matches_seal": true,
+  "files": 9,
+  "live_url": "https://clawx.click/evidence/mod1b-heldout-family-2026-11-29/"
+ },
+ {
+  "bundle": "evidence-genesis-corpus-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000975",
+  "sealed_at": "2026-11-29T23:45:03Z",
+  "sealed_merkle_root": "a808b5de673638174497eb9832da9a6ebfae66adb361ba72cdaddc02aa3e4da9",
+  "current_root_matches_seal": true,
+  "files": 7,
+  "live_url": "https://clawx.click/evidence/evidence-genesis-corpus-2026-11-29/"
+ },
+ {
+  "bundle": "mth2-corrected-equal-budget-2026-11-29",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000963",
+  "sealed_at": "2026-11-29T18:24:21Z",
+  "sealed_merkle_root": "cb98c77d07917718e99878a97821768bac36cb6413251e648ad1d9d57107c122",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/mth2-corrected-equal-budget-2026-11-29/"
+ },
+ {
+  "bundle": "p7-substrate-powered-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000962",
+  "sealed_at": "2026-11-29T18:22:17Z",
+  "sealed_merkle_root": "b47fbf2de9560b27bc7869299347d6f4672780cd868764915cc33f62cee59a02",
+  "current_root_matches_seal": true,
+  "files": 6,
+  "live_url": "https://clawx.click/evidence/p7-substrate-powered-2026-11-29/"
+ },
+ {
+  "bundle": "p6-substrate-transfer-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000960",
+  "sealed_at": "2026-11-29T18:17:49Z",
+  "sealed_merkle_root": "e8f5af81db4c29228baca9111c70bd3cd0e6e61bf29a95459454cfdef1b5426c",
+  "current_root_matches_seal": true,
+  "files": 7,
+  "live_url": "https://clawx.click/evidence/p6-substrate-transfer-2026-11-29/"
+ },
+ {
+  "bundle": "mth1-methodology-selection-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000959",
+  "sealed_at": "2026-11-29T18:07:41Z",
+  "sealed_merkle_root": "698b17022dc960e83da0efc7de54910a78fe829afb98c5342259502da0861c98",
+  "current_root_matches_seal": true,
+  "files": 10,
+  "live_url": "https://clawx.click/evidence/mth1-methodology-selection-2026-11-29/"
+ },
+ {
+  "bundle": "lex2-induced-divergence-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000958",
+  "sealed_at": "2026-11-29T18:00:02Z",
+  "sealed_merkle_root": "65a994b103bdc8d8d73c9b6fbab0823a45cf325a16e418ebf95edb09910a5a1a",
+  "current_root_matches_seal": true,
+  "files": 10,
+  "live_url": "https://clawx.click/evidence/lex2-induced-divergence-2026-11-29/"
+ },
+ {
+  "bundle": "p5-paired-meta-selection-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000957",
+  "sealed_at": "2026-11-29T17:57:37Z",
+  "sealed_merkle_root": "48eec246386215ca5e6c02e8cd3824fe6732c7d3872e90dfbf545f99b6eb6185",
+  "current_root_matches_seal": true,
+  "files": 7,
+  "live_url": "https://clawx.click/evidence/p5-paired-meta-selection-2026-11-29/"
+ },
+ {
+  "bundle": "iocp3-governed-campaign-2026-11-29",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000956",
+  "sealed_at": "2026-11-29T17:53:05Z",
+  "sealed_merkle_root": "dc85978a1c7f64dd021aa07c7f45157954cf02bb1f600e7fef1381db04f0410e",
+  "current_root_matches_seal": true,
+  "files": 12,
+  "live_url": "https://clawx.click/evidence/iocp3-governed-campaign-2026-11-29/"
+ },
+ {
+  "bundle": "p4-paired-selection-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000955",
+  "sealed_at": "2026-11-29T17:53:03Z",
+  "sealed_merkle_root": "b0df4504367e5ac253abc9e608854d319a4e908e4ac061f45c92a82c20f370e2",
+  "current_root_matches_seal": true,
+  "files": 7,
+  "live_url": "https://clawx.click/evidence/p4-paired-selection-2026-11-29/"
+ },
+ {
+  "bundle": "p3-transfer-matrix-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000953",
+  "sealed_at": "2026-11-29T17:47:31Z",
+  "sealed_merkle_root": "086921514e84887fe8ecb778ebba8a6a8aea72c9b2da75322ad58b0aade8dda6",
+  "current_root_matches_seal": true,
+  "files": 7,
+  "live_url": "https://clawx.click/evidence/p3-transfer-matrix-2026-11-29/"
+ },
+ {
+  "bundle": "lex-lineage-exchange-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000952",
+  "sealed_at": "2026-11-29T17:44:05Z",
+  "sealed_merkle_root": "10f4241fe4ee7e3258cdc335446cc6c83d914020059af3cfc4e27646343d0a7a",
+  "current_root_matches_seal": true,
+  "files": 10,
+  "live_url": "https://clawx.click/evidence/lex-lineage-exchange-2026-11-29/"
+ },
+ {
+  "bundle": "iocp2-benchmark-reproduction-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000950",
+  "sealed_at": "2026-11-29T17:04:20Z",
+  "sealed_merkle_root": "77c4a0b8c93c71b09f6b247d5443805da470350d50ce988e0e789e140f20fdd0",
+  "current_root_matches_seal": true,
+  "files": 12,
+  "live_url": "https://clawx.click/evidence/iocp2-benchmark-reproduction-2026-11-29/"
+ },
+ {
+  "bundle": "iocp-intelligence-operations-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000944",
+  "sealed_at": "2026-11-29T16:29:08Z",
+  "sealed_merkle_root": "b00751d75711cc7d3c7f60ba64b60fd7c6384813868143ef1b41555d01ad18ca",
+  "current_root_matches_seal": true,
+  "files": 12,
+  "live_url": "https://clawx.click/evidence/iocp-intelligence-operations-2026-11-29/"
+ },
+ {
+  "bundle": "genesis2-pure-rsi-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000943",
+  "sealed_at": "2026-11-29T16:15:04Z",
+  "sealed_merkle_root": "458ed7b011c793d4c45dbe73c2d6b38f4a43bd523de7ab0363ebe5125943579f",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/genesis2-pure-rsi-2026-11-29/"
+ },
+ {
+  "bundle": "samp1-sample-frontier-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000920",
+  "sealed_at": "2026-11-29T13:05:15Z",
+  "sealed_merkle_root": "1b368b184b4b6da0fe0156c15a26f331a19e748b5991bfe4b74186cdd25cb042",
+  "current_root_matches_seal": true,
+  "files": 10,
+  "live_url": "https://clawx.click/evidence/samp1-sample-frontier-2026-11-29/"
+ },
+ {
+  "bundle": "pds-portfolio-ceiling-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000918",
+  "sealed_at": "2026-11-29T12:49:24Z",
+  "sealed_merkle_root": "4aeb06ed5d90e76fe672b85b331df6cda8df08b1b3afc2f5a12072c7e5c3cf94",
+  "current_root_matches_seal": true,
+  "files": 7,
+  "live_url": "https://clawx.click/evidence/pds-portfolio-ceiling-2026-11-29/"
+ },
+ {
+  "bundle": "ice3-three-paradigm-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000913",
+  "sealed_at": "2026-11-29T12:24:30Z",
+  "sealed_merkle_root": "f404a697bb15b6ea3efd87d5dae165aca94b48bee2cf66b99f7b98375e4da9d7",
+  "current_root_matches_seal": true,
+  "files": 10,
+  "live_url": "https://clawx.click/evidence/ice3-three-paradigm-2026-11-29/"
+ },
+ {
+  "bundle": "pad-pareto-admission-2026-11-29",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000909",
+  "sealed_at": "2026-11-29T12:10:40Z",
+  "sealed_merkle_root": "54063db892254f6a7ccc7e54daa4f3e2d6d4b7c537cb599a2ce95c56334097e0",
+  "current_root_matches_seal": true,
+  "files": 7,
+  "live_url": "https://clawx.click/evidence/pad-pareto-admission-2026-11-29/"
+ },
+ {
+  "bundle": "ice2-heterogeneous-portfolio-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000906",
+  "sealed_at": "2026-11-29T12:01:08Z",
+  "sealed_merkle_root": "3b366290cf2a93ce0bc831b592f3706df1863bdd1308b203894c794897758068",
+  "current_root_matches_seal": true,
+  "files": 12,
+  "live_url": "https://clawx.click/evidence/ice2-heterogeneous-portfolio-2026-11-29/"
+ },
+ {
+  "bundle": "mec1-mechanism-class-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000905",
+  "sealed_at": "2026-11-29T11:57:53Z",
+  "sealed_merkle_root": "25df6690913b505854adb603a20c0104eb94a4db2a4b89851c5334ad14317ad7",
+  "current_root_matches_seal": true,
+  "files": 10,
+  "live_url": "https://clawx.click/evidence/mec1-mechanism-class-2026-11-29/"
+ },
+ {
+  "bundle": "fdy-open-world-foundry-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000900",
+  "sealed_at": "2026-11-29T11:15:56Z",
+  "sealed_merkle_root": "ee3a48f440e3ed98d7352c9098dc6f92129071ccc0c9dee0ad4d86b42701761e",
+  "current_root_matches_seal": true,
+  "files": 9,
+  "live_url": "https://clawx.click/evidence/fdy-open-world-foundry-2026-11-29/"
+ },
+ {
+  "bundle": "ice-intelligence-compounding-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000898",
+  "sealed_at": "2026-11-29T11:15:55Z",
+  "sealed_merkle_root": "9c6268c5e4d8d4dabbea9636329278b2b7e62c8bf6fa70ea964fce62d5eb4625",
+  "current_root_matches_seal": true,
+  "files": 12,
+  "live_url": "https://clawx.click/evidence/ice-intelligence-compounding-2026-11-29/"
+ },
+ {
+  "bundle": "oec2-top-k-composition-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000899",
+  "sealed_at": "2026-11-29T11:15:55Z",
+  "sealed_merkle_root": "2bbb393491b983808f568c9bd8006c3775f16af9a8d1e67dfd8b459d0e1c407d",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/oec2-top-k-composition-2026-11-29/"
+ },
+ {
+  "bundle": "oec-open-ended-composition-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000897",
+  "sealed_at": "2026-11-29T11:06:36Z",
+  "sealed_merkle_root": "2b978a323d5409f1fa3d3d4625a461ef9018ee0914bffb17b7731bbb19cd5d63",
+  "current_root_matches_seal": true,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/oec-open-ended-composition-2026-11-29/"
+ },
+ {
+  "bundle": "soo-self-originating-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000896",
+  "sealed_at": "2026-11-29T11:03:40Z",
+  "sealed_merkle_root": "1848e46c042da3dc6684afde516b73bfa52bee409109ac439338a49f0a943240",
+  "current_root_matches_seal": true,
+  "files": 9,
+  "live_url": "https://clawx.click/evidence/soo-self-originating-2026-11-29/"
+ },
+ {
+  "bundle": "mfo-frontier-organism-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000885",
+  "sealed_at": "2026-11-29T03:06:06Z",
+  "sealed_merkle_root": "3327b02c40a86f55332471e407e9345152dcdeab03527ca804df2ff9f07a3bb9",
+  "current_root_matches_seal": true,
+  "files": 50,
+  "live_url": "https://clawx.click/evidence/mfo-frontier-organism-2026-11-29/"
+ },
+ {
+  "bundle": "frj-research-judgment-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000873",
+  "sealed_at": "2026-11-29T01:15:19Z",
+  "sealed_merkle_root": "6d689a79efc5019ab250c6db6e3c5bd5e3d86f82634c88f5eaf01483a9957f6b",
+  "current_root_matches_seal": false,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/frj-research-judgment-2026-11-29/"
+ },
+ {
+  "bundle": "gtx-governed-transfer-2026-11-29",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000872",
+  "sealed_at": "2026-11-29T01:08:43Z",
+  "sealed_merkle_root": "14c55f139b23d146ac2a433f20e837b40261598e17fcc1a8309563bf96987d7f",
+  "current_root_matches_seal": true,
+  "files": 18,
+  "live_url": "https://clawx.click/evidence/gtx-governed-transfer-2026-11-29/"
+ },
+ {
+  "bundle": "scope-signed-call-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000864",
+  "sealed_at": "2026-11-28T23:22:17Z",
+  "sealed_merkle_root": "29bdf9cdb68af54e8f609e056f494b138a529f3eebceb7ca3f9363335e887840",
+  "current_root_matches_seal": true,
+  "files": 8,
+  "live_url": "https://clawx.click/evidence/scope-signed-call-2026-11-29/"
+ },
+ {
+  "bundle": "lse-registry-lease-2026-11-28",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000852",
+  "sealed_at": "2026-11-28T22:53:40Z",
+  "sealed_merkle_root": "9ee234c9228b54c0680d04f5fe1eeb229731003b818b6d04df641f72bbcb3c85",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/lse-registry-lease-2026-11-28/"
+ },
+ {
+  "bundle": "gmz-assurance-succession-2026-11-29",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000851",
+  "sealed_at": "2026-11-28T22:51:37Z",
+  "sealed_merkle_root": "29f7bae6163c6a3f8973eb258a5e514fae58b1f5f8f1758c6d6da3dd21263730",
+  "current_root_matches_seal": true,
+  "files": 7,
+  "live_url": "https://clawx.click/evidence/gmz-assurance-succession-2026-11-29/"
+ },
+ {
+  "bundle": "rvp-reviewer-packet-2026-11-29",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000846",
+  "sealed_at": "2026-11-28T22:34:20Z",
+  "sealed_merkle_root": "03bcf02487ef82947c751bcdbba11f3caa8c0e14a4f3cae74ab1dda3da1361ed",
+  "current_root_matches_seal": true,
+  "files": 129,
+  "live_url": "https://clawx.click/evidence/rvp-reviewer-packet-2026-11-29/"
+ },
+ {
+  "bundle": "oid-organism-integrity-2026-11-28",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000769",
+  "sealed_at": "2026-11-28T13:41:37Z",
+  "sealed_merkle_root": "5a81de04e1b1935335b396f10e170ca971c1d9d62bc46b1dc1f9efffc2ded8d5",
+  "current_root_matches_seal": true,
+  "files": 13,
+  "live_url": "https://clawx.click/evidence/oid-organism-integrity-2026-11-28/"
+ },
+ {
+  "bundle": "quorum-memory-rsi-2026-11-27",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000581",
+  "sealed_at": "2026-11-27T15:18:47Z",
+  "sealed_merkle_root": "55d1695411eb08b10ee26cec383fa27403548e35302e76c673a979da19dc27cd",
+  "current_root_matches_seal": true,
+  "files": 25,
+  "live_url": "https://clawx.click/evidence/quorum-memory-rsi-2026-11-27/"
+ },
+ {
+  "bundle": "shared-memory-rsi-borrow-2026-11-27",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000568",
+  "sealed_at": "2026-11-27T13:33:31Z",
+  "sealed_merkle_root": "0326850615cb6c4528415dd6033406dcaeeccaccb92a0de3f44d72f2e5ade886",
+  "current_root_matches_seal": true,
+  "files": 23,
+  "live_url": "https://clawx.click/evidence/shared-memory-rsi-borrow-2026-11-27/"
+ },
+ {
+  "bundle": "shared-memory-rsi-2026-11-27",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000557",
+  "sealed_at": "2026-11-27T12:55:43Z",
+  "sealed_merkle_root": "250b682682616ce45a8b579ac875ce3043fa30fa3f4ebdd9e51296385ffd7af5",
+  "current_root_matches_seal": true,
+  "files": 25,
+  "live_url": "https://clawx.click/evidence/shared-memory-rsi-2026-11-27/"
+ },
+ {
+  "bundle": "pbft-safety-hardening-2026-11-26",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000363",
+  "sealed_at": "2026-11-26T11:54:56Z",
+  "sealed_merkle_root": "864bf4747771d80b10d14fb2084b2515f87d925f01e4a99fe925f5f13f0c5541",
+  "current_root_matches_seal": false,
+  "files": 8,
+  "live_url": "https://clawx.click/evidence/pbft-safety-hardening-2026-11-26/"
+ },
+ {
+  "bundle": "pbft-safety-fix-2026-11-24",
+  "repo": "cain-42-trust-fabric-evidence",
+  "seal": "OMEGA-000000157",
+  "sealed_at": "2026-11-24T19:05:40Z",
+  "sealed_merkle_root": "bc9e138157b41bcc6430b841a11f3e898df47d6466121f036ecd5c058fdc7d21",
+  "current_root_matches_seal": false,
+  "files": 11,
+  "live_url": "https://clawx.click/evidence/pbft-safety-fix-2026-11-24/"
+ },
+ {
+  "bundle": "e95-recursive-intelligence-2026-11-18",
+  "repo": "cain-42-rsi-evidence",
+  "seal": "OMEGA-000000070",
+  "sealed_at": "2026-11-23T21:11:24Z",
+  "sealed_merkle_root": "manifest-sha256:04214ed8f2d97fa006138ec17f73edd16b9af4d6701ea91d076676fcc8447407",
+  "current_root_matches_seal": false,
+  "files": 25,
+  "live_url": "https://clawx.click/evidence/e95-recursive-intelligence-2026-11-18/"
+ }
+]
