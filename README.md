@@ -5,7 +5,7 @@ Main repo: [CAIN-42-Superorganism](https://github.com/cainstudio/CAIN-42-Superor
 
 Frontier research lines: transfer, real benchmarks (CLADDER, ARC), Level-E, lineage exchange, open-world foundries.
 
-**110 OMEGA-sealed evidence bundles.** Each is preregistered and signed (Ed25519 manifest, per-file SHA-256, Merkle root) and ships a standalone offline verifier that imports no CAIN code. Positive, partial and negative results are published alike.
+**110 OMEGA-sealed evidence bundles.** Each is preregistered and signed (Ed25519 manifest, per-file SHA-256, Merkle root) and ships a standalone offline verifier that imports no CAIN code (two exceptions, `ice2` and `ice3`, import the withheld engine and are listed as known failures). Positive, partial and negative results are published alike.
 
 
 Engine source is withheld (FIRME AI CORPORATION IP). Verification is record-level. Seals: [cain-42-verifier-kits](https://github.com/cainstudio/cain-42-verifier-kits).
@@ -15,7 +15,7 @@ Engine source is withheld (FIRME AI CORPORATION IP). Verification is record-leve
 
 ```bash
 git clone --depth 1 https://github.com/cainstudio/cain-42-frontier-research-lines && cd cain-42-frontier-research-lines
-pip install cryptography
+pip install cryptography numpy   # numpy: needed by several verifiers; use a venv if pip is PEP 668-locked
 python3 verify_all.py            # 60 s: hash every file, check every Merkle root against its OMEGA seal,
                                  # re-run every fast verifier, then a random sample of slow ones
 CAIN_AUDIT_SEED=my-seed python3 verify_all.py   # you choose the random sample
