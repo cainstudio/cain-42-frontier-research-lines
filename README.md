@@ -11,6 +11,8 @@ Frontier research lines: transfer, real benchmarks (CLADDER, ARC), Level-E, line
 Engine source is withheld (FIRME AI CORPORATION IP). Verification is record-level. Seals: [cain-42-verifier-kits](https://github.com/cainstudio/cain-42-verifier-kits).
 
 
+What the claims are, and what would verify or refute them: [`CLAIMS.md`](CLAIMS.md). Current status of AGI and RSI: not verified, not refuted.
+
 ## Audit it in under 60 seconds
 
 ```bash
