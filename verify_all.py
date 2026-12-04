@@ -69,6 +69,8 @@ KNOWN = {
   "e295-complete-version-space-2026-11-25": "study WITHDRAWN before publication (unsound candidate filter); kept as a record, not cited as evidence",
   "frj-research-judgment-2026-11-29": "two files (seal + publication record) were added after sealing; its verifier requires the exact sealed file set (31/32)",
   "gtx-governed-transfer-2026-11-29": "GTX_VERIFICATION_RESULTS.json was regenerated after sealing, so its hash differs from the manifest; the bundle verifier itself passes 36/36",
+  "ice2-heterogeneous-portfolio-2026-11-29": "its verifier imports the withheld engine package `cain` (IP), which is not in this repo; hashes and Merkle root can still be checked",
+  "ice3-three-paradigm-2026-11-29": "its verifier imports the withheld engine package `cain` (IP), which is not in this repo; hashes and Merkle root can still be checked",
   "rsi-kit-2-2026-11-30": "a reviewer kit, not a study: it re-verifies other bundles and expects the clawx-site/evidence directory layout",
   "rsi-reviewer-kit-2026-11-30": "a reviewer kit, not a study: it re-verifies other bundles and expects the clawx-site/evidence directory layout",
 }
