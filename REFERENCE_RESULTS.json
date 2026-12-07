@@ -1,1785 +1,1354 @@
 {
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
  "summary": {
-  "bundles": 110,
-  "pass": 106,
-  "fail": 4,
-  "fail_with_published_explanation": 4,
+  "kit": "2.1.0",
   "mode": "full",
-  "slow_verifiers_sampled": 0,
-  "verifier_reexecuted": 107,
-  "verifier_skipped_quick": 0,
-  "verifier_needs_manual_args": 0,
-  "merkle_root_matches_seal": 106,
-  "files_hashed": 967,
-  "wall_seconds": 21.8,
-  "python": "3.12.3"
+  "bundles": 110,
+  "PASS": 103,
+  "PARTIAL": 3,
+  "UNSUPPORTED": 2,
+  "BLOCKED": 0,
+  "FAIL": 2,
+  "verifiers_run_ok": 106,
+  "ledger": "verified",
+  "python": "3.14.4"
  },
  "results": [
   {
    "bundle": "arcx-color-role-2026-12-01",
-   "omega_seal": "OMEGA-000001546",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000001546",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
    "verifier": "verify_arcx_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PARTIAL",
+   "reasons": [
+    "weak_root_covers_first_file_only"
    ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.05
+   "seconds": 0.21
   },
   {
    "bundle": "arcx2-object-centric-2026-12-02",
-   "omega_seal": "OMEGA-000001659",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 7,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000001659",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
    "verifier": "verify_arcx2_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PARTIAL",
+   "reasons": [
+    "weak_root_covers_first_file_only"
    ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.05
+   "seconds": 0.27
   },
   {
    "bundle": "cladder-full-1-2026-11-30",
-   "omega_seal": "OMEGA-000001000",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 7,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000001000",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
    "verifier": "verify_cladder_full_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "CLADDER-FULL-1 OK \u00b7 SURFACE_INVARIANCE_CONFIRMED_FULL_RELEASE \u00b7 10560 official questions \u00b7 test_a combo +0.2893 \u00b7 story sign p 0.019531"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
+   "tail": "CLADDER-FULL-1 OK \u00b7 SURFACE_INVARIANCE_CONFIRMED_FULL_RELEASE \u00b7 10560 official questions \u00b7 test_a combo +0.2893 \u00b7 story sign p 0.019531",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.23
   },
   {
    "bundle": "clt-2-open-world-cross-lineage-2026-12-01",
-   "omega_seal": "OMEGA-000001559",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000001559",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
    "verifier": "verify_clt_2_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "19/19 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
+   "tail": "19/19 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.19
   },
   {
    "bundle": "clt-2b-residual-gate-transfer-2026-12-01",
-   "omega_seal": "OMEGA-000001577",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000001577",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
    "verifier": "verify_clt_2b_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "19/19 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
+   "tail": "19/19 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.13
   },
   {
    "bundle": "clt-cross-lineage-transfer-2026-11-30",
-   "omega_seal": "OMEGA-000001342",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 7,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000001342",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
    "verifier": "verify_clt_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "0 failed check(s)"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.05
+   "tail": "0 failed check(s)",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.21
   },
   {
    "bundle": "e95-recursive-intelligence-2026-11-18",
-   "omega_seal": "OMEGA-000000070",
-   "merkle_root_matches_seal": false,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 23,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000000800",
+   "listing": "MANIFEST.json",
+   "files_verified": 23,
    "verifier": "verify_e95_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "NOTE: counts are recomputed from recorded rows; the verifier does not re-run the symbolic search."
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.03
+   "tail": "NOTE: counts are recomputed from recorded rows; the verifier does not re-run the symbolic search.",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.1
   },
   {
    "bundle": "eg-docket-2026-11-30",
-   "omega_seal": "OMEGA-000000983",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 4,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000000983",
+   "listing": "MANIFEST.json",
+   "files_verified": 4,
    "verifier": "verify_docket_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "15/15 verifiers exit 0, 128 checks, 15/15 seal signatures valid"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
+   "tail": "15/15 verifiers exit 0, 128 checks, 15/15 seal signatures valid",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.13
   },
   {
    "bundle": "evidence-genesis-corpus-2026-11-29",
-   "omega_seal": "OMEGA-000000975",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 4,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000000975",
+   "listing": "MANIFEST.json",
+   "files_verified": 4,
    "verifier": "verify_corpus_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "corpus verifier: 13 passed, 0 failed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.03
-  },
-  {
-   "bundle": "fdy-open-world-foundry-2026-11-29",
-   "omega_seal": "OMEGA-000000900",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 7,
-   "hash_mismatch": [],
-   "verifier": "verify_fdy_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "15/15 checks; verdict NOT_SUPPORTED"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.15
-  },
-  {
-   "bundle": "frj-research-judgment-2026-11-29",
-   "omega_seal": "OMEGA-000000873",
-   "merkle_root_matches_seal": false,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_frj_offline.py",
-   "verifier_ok": false,
-   "tail": [
-    "FRJ FAILED: 31/32"
-   ],
-   "pass": false,
-   "missing": [],
-   "known_issue": "two files (seal + publication record) were added after sealing; its verifier requires the exact sealed file set (31/32)",
-   "seconds": 12.84
-  },
-  {
-   "bundle": "genesis2-pure-rsi-2026-11-29",
-   "omega_seal": "OMEGA-000000943",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_genesis2_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "14/14 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.05
-  },
-  {
-   "bundle": "gfs-algebraic-improver-2026-12-01",
-   "omega_seal": "OMEGA-000001350",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 4,
-   "hash_mismatch": [],
-   "verifier": "verify_gfs_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.68
-  },
-  {
-   "bundle": "gmz-assurance-succession-2026-11-29",
-   "omega_seal": "OMEGA-000000851",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 3,
-   "hash_mismatch": [],
-   "verifier": "verify_gmz_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "verdict CERTIFICATE_SUCCESSOR_VERIFIED"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "gtx-governed-transfer-2026-11-29",
-   "omega_seal": "OMEGA-000000872",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 14,
-   "hash_mismatch": [
-    "GTX_VERIFICATION_RESULTS.json"
-   ],
-   "verifier": "verify_gtx_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "{\"ok\": true, \"checks_passed\": 36, \"checks_total\": 36, \"verdict_recomputed\": \"GOVERNED_TRANSFER_SUPPORTED\"}"
-   ],
-   "pass": false,
-   "missing": [],
-   "known_issue": "GTX_VERIFICATION_RESULTS.json was regenerated after sealing, so its hash differs from the manifest; the bundle verifier itself passes 36/36",
-   "seconds": 0.31
-  },
-  {
-   "bundle": "hpx-operator-headroom-2026-11-30",
-   "omega_seal": "OMEGA-000001036",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_hpx_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.3
-  },
-  {
-   "bundle": "ice-intelligence-compounding-2026-11-29",
-   "omega_seal": "OMEGA-000000898",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_ice_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 4.74
-  },
-  {
-   "bundle": "ice2-heterogeneous-portfolio-2026-11-29",
-   "omega_seal": "OMEGA-000000906",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 7,
-   "hash_mismatch": [],
-   "verifier": "verify_ice2_offline.py",
-   "verifier_ok": false,
-   "tail": [
-    "ModuleNotFoundError: No module named 'cain'"
-   ],
-   "pass": false,
-   "missing": [],
-   "known_issue": "its verifier imports the withheld engine package `cain` (IP), which is not in this repo; hashes and Merkle root can still be checked",
-   "seconds": 0.05
-  },
-  {
-   "bundle": "ice3-three-paradigm-2026-11-29",
-   "omega_seal": "OMEGA-000000913",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 7,
-   "hash_mismatch": [],
-   "verifier": "verify_ice3_offline.py",
-   "verifier_ok": false,
-   "tail": [
-    "ModuleNotFoundError: No module named 'cain'"
-   ],
-   "pass": false,
-   "missing": [],
-   "known_issue": "its verifier imports the withheld engine package `cain` (IP), which is not in this repo; hashes and Merkle root can still be checked",
-   "seconds": 0.05
-  },
-  {
-   "bundle": "iocp-intelligence-operations-2026-11-29",
-   "omega_seal": "OMEGA-000000944",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 9,
-   "hash_mismatch": [],
-   "verifier": "verify_iocp_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "iocp2-benchmark-reproduction-2026-11-29",
-   "omega_seal": "OMEGA-000000950",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 9,
-   "hash_mismatch": [],
-   "verifier": "verify_iocp2_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.29
-  },
-  {
-   "bundle": "iocp3-governed-campaign-2026-11-29",
-   "omega_seal": "OMEGA-000000956",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 9,
-   "hash_mismatch": [],
-   "verifier": "verify_iocp3_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.54
-  },
-  {
-   "bundle": "k3-2-identifiability-breakthrough-2026-12-01",
-   "omega_seal": "OMEGA-000001562",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_k3_2_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "19/19 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "ler1-level-e-replication-2026-12-01",
-   "omega_seal": "OMEGA-000001534",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_ler1_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "ler2-cost-of-discovery-2026-12-01",
-   "omega_seal": "OMEGA-000001539",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_ler2_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "ler3-level-e-docket-2026-12-01",
-   "omega_seal": "OMEGA-000001548",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 5,
-   "hash_mismatch": [],
-   "verifier": "verify_ler3_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "lex-lineage-exchange-2026-11-29",
-   "omega_seal": "OMEGA-000000952",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_lex_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.08
-  },
-  {
-   "bundle": "lex1-recursive-process-2026-12-01",
-   "omega_seal": "OMEGA-000001533",
-   "merkle_root_matches_seal": true,
-   "manifest": null,
-   "files_hashed": 0,
-   "hash_mismatch": [],
-   "verifier": "verify_lex1_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "lex2-induced-divergence-2026-11-29",
-   "omega_seal": "OMEGA-000000958",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_lex2_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.09
-  },
-  {
-   "bundle": "lex3-fidelity-falsification-2026-12-01",
-   "omega_seal": "OMEGA-000001574",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_lex_3_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "19/19 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "lrl-lineage-relay-2026-12-01",
-   "omega_seal": "OMEGA-000001365",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 9,
-   "hash_mismatch": [],
-   "verifier": "verify_lrl_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "lse-registry-lease-2026-11-28",
-   "omega_seal": "OMEGA-000000852",
-   "merkle_root_matches_seal": true,
-   "manifest": "LSE_MANIFEST.json",
-   "files_hashed": 15,
-   "hash_mismatch": [],
-   "verifier": "verify_lse_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "61/61 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 6.76
-  },
-  {
-   "bundle": "lve10-gate-calibration-2026-12-01",
-   "omega_seal": "OMEGA-000001545",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_lve10_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.3
-  },
-  {
-   "bundle": "lve11-operator-supply-2026-12-01",
-   "omega_seal": "OMEGA-000001552",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_lve11_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.26
-  },
-  {
-   "bundle": "lve12-frontier-acquisition-2026-12-01",
-   "omega_seal": "OMEGA-000001571",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_lve12_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.24
-  },
-  {
-   "bundle": "lve7-nonfixed-level-e-2026-12-01",
-   "omega_seal": "OMEGA-000001507",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 4,
-   "hash_mismatch": [],
-   "verifier": "verify_lve7_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "lve8-grammar-level-e-2026-12-01",
-   "omega_seal": "OMEGA-000001511",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 4,
-   "hash_mismatch": [],
-   "verifier": "verify_lve8_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "lve9-compounding-process-2026-12-01",
-   "omega_seal": "OMEGA-000001537",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 9,
-   "hash_mismatch": [],
-   "verifier": "verify_lve9_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.34
-  },
-  {
-   "bundle": "mal-2-auto-mechanism-discovery-2026-12-01",
-   "omega_seal": "OMEGA-000001556",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_mal_2_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "19/19 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "mal-mechanism-library-2026-12-01",
-   "omega_seal": "OMEGA-000001345",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 9,
-   "hash_mismatch": [],
-   "verifier": "verify_mal_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "mec1-mechanism-class-2026-11-29",
-   "omega_seal": "OMEGA-000000905",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_mec1_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "mfo-frontier-organism-2026-11-29",
-   "omega_seal": "OMEGA-000000885",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 48,
-   "hash_mismatch": [],
-   "verifier": "verify_mfo_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.05
-  },
-  {
-   "bundle": "mgt-materiality-gate-2026-12-01",
-   "omega_seal": "OMEGA-000001333",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 9,
-   "hash_mismatch": [],
-   "verifier": "verify_mgt_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.08
-  },
-  {
-   "bundle": "mod1-model-primitive-invention-2026-11-29",
-   "omega_seal": "OMEGA-000000982",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 6,
-   "hash_mismatch": [],
-   "verifier": "verify_mod1_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "verdict: DIAGNOSED_MODEL_PRIMITIVE_INVENTION_SUPPORTED"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "mod1b-heldout-family-2026-11-29",
-   "omega_seal": "OMEGA-000000979",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 5,
-   "hash_mismatch": [],
-   "verifier": "verify_mod1b_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "verdict: TRANSFER_NOT_SUPPORTED"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "mod1c-heldout-family-hint-2026-11-29",
-   "omega_seal": "OMEGA-000000981",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 5,
-   "hash_mismatch": [],
-   "verifier": "verify_mod1c_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "verdict: TRANSFER_NOT_SUPPORTED"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "model-rsi-1-real-llm-discovery-2026-12-01",
-   "omega_seal": "OMEGA-000001567",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 9,
-   "hash_mismatch": [],
-   "verifier": "verify_model_rsi_1_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "19/19 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "model-rsi-1b-real-llm-discovery-2026-12-01",
-   "omega_seal": "OMEGA-000001568",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 9,
-   "hash_mismatch": [],
-   "verifier": "verify_model_rsi_1b_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "19/19 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "mth1-methodology-selection-2026-11-29",
-   "omega_seal": "OMEGA-000000959",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 7,
-   "hash_mismatch": [],
-   "verifier": "verify_mth1_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.03
-  },
-  {
-   "bundle": "mth2-corrected-equal-budget-2026-11-29",
-   "omega_seal": "OMEGA-000000963",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_mth2_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.03
-  },
-  {
-   "bundle": "oec-open-ended-composition-2026-11-29",
-   "omega_seal": "OMEGA-000000897",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 9,
-   "hash_mismatch": [],
-   "verifier": "verify_oec_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "oec2-top-k-composition-2026-11-29",
-   "omega_seal": "OMEGA-000000899",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 9,
-   "hash_mismatch": [],
-   "verifier": "verify_oec2_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "oid-organism-integrity-2026-11-28",
-   "omega_seal": "OMEGA-000000769",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 6,
-   "hash_mismatch": [],
-   "verifier": "verify_oid_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "58/58 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.05
-  },
-  {
-   "bundle": "p16-real-traffic-ap-2026-11-30",
-   "omega_seal": "OMEGA-000000986",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 2,
-   "hash_mismatch": [],
-   "verifier": "verify_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "5/5 checks passed - P-16 AP 0.0850 n 3000"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.03
-  },
-  {
-   "bundle": "p17-real-traffic-graded-2026-11-30",
-   "omega_seal": "OMEGA-000000985",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 2,
-   "hash_mismatch": [],
-   "verifier": "verify_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "5/5 checks passed - P-17 AP 0.0850 n 3000"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.03
-  },
-  {
-   "bundle": "p3-transfer-matrix-2026-11-29",
-   "omega_seal": "OMEGA-000000953",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 4,
-   "hash_mismatch": [],
-   "verifier": "verify_tm_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "9/9 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.03
-  },
-  {
-   "bundle": "p4-paired-selection-2026-11-29",
-   "omega_seal": "OMEGA-000000955",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 4,
-   "hash_mismatch": [],
-   "verifier": "verify_p4_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "10/10 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.03
-  },
-  {
-   "bundle": "p5-paired-meta-selection-2026-11-29",
-   "omega_seal": "OMEGA-000000957",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 4,
-   "hash_mismatch": [],
-   "verifier": "verify_p5_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "9/9 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.03
-  },
-  {
-   "bundle": "p6-substrate-transfer-2026-11-29",
-   "omega_seal": "OMEGA-000000960",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 4,
-   "hash_mismatch": [],
-   "verifier": "verify_p6_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "9/9 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.03
-  },
-  {
-   "bundle": "p7-substrate-powered-2026-11-29",
-   "omega_seal": "OMEGA-000000962",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 3,
-   "hash_mismatch": [],
-   "verifier": "verify_p7_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "8/8 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.03
-  },
-  {
-   "bundle": "pad-pareto-admission-2026-11-29",
-   "omega_seal": "OMEGA-000000909",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 5,
-   "hash_mismatch": [],
-   "verifier": "verify_pad_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "217/217 checks; verdict NOT_SUPPORTED"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.12
-  },
-  {
-   "bundle": "pbft-safety-fix-2026-11-24",
-   "omega_seal": "OMEGA-000000157",
-   "merkle_root_matches_seal": false,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 10,
-   "hash_mismatch": [],
-   "verifier": "verify_pbft_fix_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "11/11 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "pbft-safety-hardening-2026-11-26",
-   "omega_seal": "OMEGA-000000363",
-   "merkle_root_matches_seal": false,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 7,
-   "hash_mismatch": [],
-   "verifier": "verify_pbft_hardening_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "9/9 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "pds-portfolio-ceiling-2026-11-29",
-   "omega_seal": "OMEGA-000000918",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 5,
-   "hash_mismatch": [],
-   "verifier": "verify_pds_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "218/218 checks; verdict NOT_SUPPORTED"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.11
-  },
-  {
-   "bundle": "pwr-block-budget-2026-11-30",
-   "omega_seal": "OMEGA-000001069",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 7,
-   "hash_mismatch": [],
-   "verifier": "verify_pwr_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "quorum-memory-rsi-2026-11-27",
-   "omega_seal": "OMEGA-000000581",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 19,
-   "hash_mismatch": [],
-   "verifier": "verify_qmr_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "20/20 checks"
-   ],
-   "pass": true,
-   "missing": [],
+   "tail": "corpus verifier: 13 passed, 0 failed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
    "seconds": 0.16
   },
   {
-   "bundle": "rbl-repeated-block-2026-11-30",
-   "omega_seal": "OMEGA-000001257",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_rbl_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
+   "bundle": "fdy-open-world-foundry-2026-11-29",
+   "seal": "OMEGA-000000900",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_fdy_offline.py",
+   "tail": "15/15 checks; verdict NOT_SUPPORTED",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.41
   },
   {
-   "bundle": "rca-rsi-failure-2026-12-01",
-   "omega_seal": "OMEGA-000001560",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 4,
-   "hash_mismatch": [],
-   "verifier": "verify_rca_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
+   "bundle": "frj-research-judgment-2026-11-29",
+   "seal": "OMEGA-000000873",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_frj_offline.py",
+   "tail": "FRJ FAILED: 31/32",
+   "verifier_state": "fail",
+   "state": "FAIL",
+   "reasons": [
+    "verifier_exit_1"
    ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
+   "published_explanation": "two files were added after sealing; its verifier requires the exact sealed file set",
+   "seconds": 26.03
   },
   {
-   "bundle": "rca1-root-cause-2026-12-01",
-   "omega_seal": "OMEGA-000001572",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 5,
-   "hash_mismatch": [],
-   "verifier": "verify_rca1_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
+   "bundle": "genesis2-pure-rsi-2026-11-29",
+   "seal": "OMEGA-000000943",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_genesis2_offline.py",
+   "tail": "14/14 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.21
   },
   {
-   "bundle": "rde-1-recursive-discovery-2026-12-01",
-   "omega_seal": "OMEGA-000001529",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 12,
-   "hash_mismatch": [],
-   "verifier": "verify_rde_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.05
+   "bundle": "gfs-algebraic-improver-2026-12-01",
+   "seal": "OMEGA-000001350",
+   "listing": "MANIFEST.json",
+   "files_verified": 4,
+   "verifier": "verify_gfs_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 2.63
   },
   {
-   "bundle": "rdl-depth-ladder-2026-12-01",
-   "omega_seal": "OMEGA-000001338",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 9,
-   "hash_mismatch": [],
-   "verifier": "verify_rdl_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
+   "bundle": "gmz-assurance-succession-2026-11-29",
+   "seal": "OMEGA-000000851",
+   "listing": "MANIFEST.json",
+   "files_verified": 3,
+   "verifier": "verify_gmz_offline.py",
+   "tail": "verdict CERTIFICATE_SUCCESSOR_VERIFIED",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.12
   },
   {
-   "bundle": "repro-kits-omega-inf2-2026-12-01",
-   "omega_seal": "OMEGA-000001570",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 5,
-   "hash_mismatch": [],
-   "verifier": "verify_repro_kits_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "4/4 checks passed"
+   "bundle": "gtx-governed-transfer-2026-11-29",
+   "seal": "OMEGA-000000872",
+   "listing": "MANIFEST.json",
+   "files_verified": 13,
+   "verifier": "verify_gtx_offline.py",
+   "verifier_state": "not_run_integrity_failed",
+   "state": "FAIL",
+   "reasons": [
+    "changed:GTX_VERIFICATION_RESULTS.json",
+    "content_differs_from_ledger"
    ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.03
+   "published_explanation": "GTX_VERIFICATION_RESULTS.json was regenerated after sealing",
+   "seconds": 0.01
   },
   {
-   "bundle": "review-packet-cladder-lev2-2026-11-30",
-   "omega_seal": "OMEGA-000001005",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 20,
-   "hash_mismatch": [],
-   "verifier": "verify_packet_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "PACKET OK \u2014 both bundles verify from a clean copy; external review is NOT obtained"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.49
-  },
-  {
-   "bundle": "rl2d-powered-rep2-2026-12-01",
-   "omega_seal": "OMEGA-000001483",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 7,
-   "hash_mismatch": [],
-   "verifier": "verify_rl2rep_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "ALL CHECKS PASSED"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.05
-  },
-  {
-   "bundle": "rl2d-powered-replication-2026-12-01",
-   "omega_seal": "OMEGA-000001377",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 4,
-   "hash_mismatch": [],
-   "verifier": "verify_rl2p_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 4.66
-  },
-  {
-   "bundle": "ror1-research-organism-2026-12-01",
-   "omega_seal": "OMEGA-000001536",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_leve10_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "OK"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.35
-  },
-  {
-   "bundle": "ror2-third-visit-2026-12-01",
-   "omega_seal": "OMEGA-000001543",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_leve10b_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "OK"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.39
-  },
-  {
-   "bundle": "ror3-protocol-ablation-2026-12-01",
-   "omega_seal": "OMEGA-000001558",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_leve10c_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "OK"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.29
-  },
-  {
-   "bundle": "rse-representation-expansion-2026-11-30",
-   "omega_seal": "OMEGA-000001321",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 9,
-   "hash_mismatch": [],
-   "verifier": "verify_ascent_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.05
-  },
-  {
-   "bundle": "rsi-alphabet-expansion-2026-11-30",
-   "omega_seal": "OMEGA-000001315",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_alphabet_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "rsi-ascent-fifth-rung-2026-11-30",
-   "omega_seal": "OMEGA-000001313",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_ascent_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.05
-  },
-  {
-   "bundle": "rsi-depth-100-2026-12-01",
-   "omega_seal": "OMEGA-000001336",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_depth_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "rsi-depth-2c-hybrid-smooth-nonsmooth-2026-12-01",
-   "omega_seal": "OMEGA-000001578",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_rsi_depth_2c_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "19/19 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "rsi-depth-k3-2026-12-01",
-   "omega_seal": "OMEGA-000001341",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 4,
-   "hash_mismatch": [],
-   "verifier": "verify_k3_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "rsi-evidence-audit-2026-12-01",
-   "omega_seal": "OMEGA-000001495",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 3,
-   "hash_mismatch": [],
-   "verifier": "verify_rsi_audit.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "rsi-gen-phase2-2026-12-01",
-   "omega_seal": "OMEGA-000001348",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_gen_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "rsi-k3-exhaustive-2026-12-01",
-   "omega_seal": "OMEGA-000001343",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 4,
-   "hash_mismatch": [],
-   "verifier": "verify_k3x_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "rsi-k3-oracle-budget-2026-12-01",
-   "omega_seal": "OMEGA-000001349",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 4,
-   "hash_mismatch": [],
-   "verifier": "verify_k3o_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "rsi-ninth-rung-2026-11-30",
-   "omega_seal": "OMEGA-000001320",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 7,
-   "hash_mismatch": [],
-   "verifier": "verify_ninth_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "rsi-r6-evidence-2026-12-01",
-   "omega_seal": "OMEGA-000001326",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 5,
-   "hash_mismatch": [],
-   "verifier": "verify_r6ev_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "rsi-r6-label-budget-2026-12-01",
-   "omega_seal": "OMEGA-000001337",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 4,
-   "hash_mismatch": [],
-   "verifier": "verify_r6b_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "rsi-rl2d-powered-2026-12-01",
-   "omega_seal": "OMEGA-000001493",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 3,
-   "hash_mismatch": [],
-   "verifier": "verify_rl2p_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.03
-  },
-  {
-   "bundle": "rsi-rung6-mechanistic-2026-12-01",
-   "omega_seal": "OMEGA-000001324",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 5,
-   "hash_mismatch": [],
-   "verifier": "verify_rung6_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "rsi-rungs-2b-validated-rungs-2026-12-01",
-   "omega_seal": "OMEGA-000001555",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_rsi_rungs_2b_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "19/19 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "rsi-rungs-sixth-2026-11-30",
-   "omega_seal": "OMEGA-000001318",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_rungs_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "rsi-twelfth-independent-2026-12-01",
-   "omega_seal": "OMEGA-000001323",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 6,
-   "hash_mismatch": [],
-   "verifier": "verify_twelfth_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.03
-  },
-  {
-   "bundle": "rsi-twelfth-rung-2026-11-30",
-   "omega_seal": "OMEGA-000001322",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 7,
-   "hash_mismatch": [],
-   "verifier": "verify_twelfth_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "rsib-powered-meta-2026-11-30",
-   "omega_seal": "OMEGA-000001008",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 2,
-   "hash_mismatch": [],
-   "verifier": "verify_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "6/6 \u00b7 verdict INFORMATIVE_NULL effect 0.0066 mde 0.0172"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.03
-  },
-  {
-   "bundle": "rtr-waste-router-2026-11-30",
-   "omega_seal": "OMEGA-000001033",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_rtr_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.17
-  },
-  {
-   "bundle": "rvp-reviewer-packet-2026-11-29",
-   "omega_seal": "OMEGA-000000846",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 125,
-   "hash_mismatch": [],
-   "verifier": "verify_rvp_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "FDC OK: 5 members, 4 supported, 1 preserved negative"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 3.44
-  },
-  {
-   "bundle": "rwt-1-real-world-transfer-2026-12-01",
-   "omega_seal": "OMEGA-000001566",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_rwt_1_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "19/19 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "samp1-sample-frontier-2026-11-29",
-   "omega_seal": "OMEGA-000000920",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_samp1_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "scope-signed-call-2026-11-29",
-   "omega_seal": "OMEGA-000000864",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 4,
-   "hash_mismatch": [],
-   "verifier": "verify_scope_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "verdict SIGNED_CALL_SCOPE_VERIFIED"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.03
-  },
-  {
-   "bundle": "shared-memory-rsi-2026-11-27",
-   "omega_seal": "OMEGA-000000557",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 19,
-   "hash_mismatch": [],
-   "verifier": "verify_smr_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "19/19 checks"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.08
-  },
-  {
-   "bundle": "shared-memory-rsi-borrow-2026-11-27",
-   "omega_seal": "OMEGA-000000568",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 17,
-   "hash_mismatch": [],
-   "verifier": "verify_smrb_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "18/18 checks"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.08
-  },
-  {
-   "bundle": "sml-2-superorganism-loop-efficiency-2026-12-01",
-   "omega_seal": "OMEGA-000001561",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 8,
-   "hash_mismatch": [],
-   "verifier": "verify_sml_2_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "19/19 checks passed"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.04
-  },
-  {
-   "bundle": "sml-superorganism-loop-2026-11-30",
-   "omega_seal": "OMEGA-000001339",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 4,
-   "hash_mismatch": [],
-   "verifier": "verify_sml_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.15
-  },
-  {
-   "bundle": "soo-self-originating-2026-11-29",
-   "omega_seal": "OMEGA-000000896",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 7,
-   "hash_mismatch": [],
-   "verifier": "verify_soo_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "SOO verifier: 75/75"
-   ],
-   "pass": true,
-   "missing": [],
+   "bundle": "hpx-operator-headroom-2026-11-30",
+   "seal": "OMEGA-000001036",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_hpx_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
    "seconds": 1.03
   },
   {
-   "bundle": "vista-1-search-prior-2026-12-01",
-   "omega_seal": "OMEGA-000001526",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 9,
-   "hash_mismatch": [],
-   "verifier": "verify_vista_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "}"
+   "bundle": "ice-intelligence-compounding-2026-11-29",
+   "seal": "OMEGA-000000898",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_ice_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 25.73
+  },
+  {
+   "bundle": "ice2-heterogeneous-portfolio-2026-11-29",
+   "seal": "OMEGA-000000906",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_ice2_offline.py",
+   "tail": "ModuleNotFoundError: No module named 'cain'",
+   "verifier_state": "unsupported",
+   "state": "UNSUPPORTED",
+   "reasons": [
+    "verifier_imports_withheld_code:cain"
    ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.05
+   "seconds": 0.18
+  },
+  {
+   "bundle": "ice3-three-paradigm-2026-11-29",
+   "seal": "OMEGA-000000913",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_ice3_offline.py",
+   "tail": "ModuleNotFoundError: No module named 'cain'",
+   "verifier_state": "unsupported",
+   "state": "UNSUPPORTED",
+   "reasons": [
+    "verifier_imports_withheld_code:cain"
+   ],
+   "seconds": 0.1
+  },
+  {
+   "bundle": "iocp-intelligence-operations-2026-11-29",
+   "seal": "OMEGA-000000944",
+   "listing": "MANIFEST.json",
+   "files_verified": 9,
+   "verifier": "verify_iocp_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.13
+  },
+  {
+   "bundle": "iocp2-benchmark-reproduction-2026-11-29",
+   "seal": "OMEGA-000000950",
+   "listing": "MANIFEST.json",
+   "files_verified": 9,
+   "verifier": "verify_iocp2_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.62
+  },
+  {
+   "bundle": "iocp3-governed-campaign-2026-11-29",
+   "seal": "OMEGA-000000956",
+   "listing": "MANIFEST.json",
+   "files_verified": 9,
+   "verifier": "verify_iocp3_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 1.06
+  },
+  {
+   "bundle": "k3-2-identifiability-breakthrough-2026-12-01",
+   "seal": "OMEGA-000001562",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_k3_2_offline.py",
+   "tail": "19/19 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.08
+  },
+  {
+   "bundle": "ler1-level-e-replication-2026-12-01",
+   "seal": "OMEGA-000001534",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_ler1_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.1
+  },
+  {
+   "bundle": "ler2-cost-of-discovery-2026-12-01",
+   "seal": "OMEGA-000001539",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_ler2_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.11
+  },
+  {
+   "bundle": "ler3-level-e-docket-2026-12-01",
+   "seal": "OMEGA-000001548",
+   "listing": "MANIFEST.json",
+   "files_verified": 5,
+   "verifier": "verify_ler3_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.1
+  },
+  {
+   "bundle": "lex-lineage-exchange-2026-11-29",
+   "seal": "OMEGA-000000952",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_lex_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.33
+  },
+  {
+   "bundle": "lex1-recursive-process-2026-12-01",
+   "seal": "OMEGA-000001533",
+   "listing": "MANIFEST.json",
+   "files_verified": 11,
+   "verifier": "verify_lex1_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.1
+  },
+  {
+   "bundle": "lex2-induced-divergence-2026-11-29",
+   "seal": "OMEGA-000000958",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_lex2_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.32
+  },
+  {
+   "bundle": "lex3-fidelity-falsification-2026-12-01",
+   "seal": "OMEGA-000001574",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_lex_3_offline.py",
+   "tail": "19/19 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.09
+  },
+  {
+   "bundle": "lrl-lineage-relay-2026-12-01",
+   "seal": "OMEGA-000001365",
+   "listing": "MANIFEST.json",
+   "files_verified": 9,
+   "verifier": "verify_lrl_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.08
+  },
+  {
+   "bundle": "lse-registry-lease-2026-11-28",
+   "seal": "OMEGA-000000852",
+   "listing": "MANIFEST.json",
+   "files_verified": 15,
+   "verifier": "verify_lse_offline.py",
+   "tail": "61/61 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 27.58
+  },
+  {
+   "bundle": "lve10-gate-calibration-2026-12-01",
+   "seal": "OMEGA-000001545",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_lve10_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.89
+  },
+  {
+   "bundle": "lve11-operator-supply-2026-12-01",
+   "seal": "OMEGA-000001552",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_lve11_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.74
+  },
+  {
+   "bundle": "lve12-frontier-acquisition-2026-12-01",
+   "seal": "OMEGA-000001571",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_lve12_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.76
+  },
+  {
+   "bundle": "lve7-nonfixed-level-e-2026-12-01",
+   "seal": "OMEGA-000001507",
+   "listing": "MANIFEST.json",
+   "files_verified": 4,
+   "verifier": "verify_lve7_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.1
+  },
+  {
+   "bundle": "lve8-grammar-level-e-2026-12-01",
+   "seal": "OMEGA-000001511",
+   "listing": "MANIFEST.json",
+   "files_verified": 4,
+   "verifier": "verify_lve8_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.09
+  },
+  {
+   "bundle": "lve9-compounding-process-2026-12-01",
+   "seal": "OMEGA-000001537",
+   "listing": "MANIFEST.json",
+   "files_verified": 9,
+   "verifier": "verify_lve9_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.93
+  },
+  {
+   "bundle": "mal-2-auto-mechanism-discovery-2026-12-01",
+   "seal": "OMEGA-000001556",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_mal_2_offline.py",
+   "tail": "19/19 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.1
+  },
+  {
+   "bundle": "mal-mechanism-library-2026-12-01",
+   "seal": "OMEGA-000001345",
+   "listing": "MANIFEST.json",
+   "files_verified": 9,
+   "verifier": "verify_mal_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.08
+  },
+  {
+   "bundle": "mec1-mechanism-class-2026-11-29",
+   "seal": "OMEGA-000000905",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_mec1_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.08
+  },
+  {
+   "bundle": "mfo-frontier-organism-2026-11-29",
+   "seal": "OMEGA-000000885",
+   "listing": "MANIFEST.json",
+   "files_verified": 48,
+   "verifier": "verify_mfo_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.12
+  },
+  {
+   "bundle": "mgt-materiality-gate-2026-12-01",
+   "seal": "OMEGA-000001333",
+   "listing": "MANIFEST.json",
+   "files_verified": 9,
+   "verifier": "verify_mgt_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.26
+  },
+  {
+   "bundle": "mod1-model-primitive-invention-2026-11-29",
+   "seal": "OMEGA-000000982",
+   "listing": "MANIFEST.json",
+   "files_verified": 6,
+   "verifier": "verify_mod1_offline.py",
+   "tail": "verdict: DIAGNOSED_MODEL_PRIMITIVE_INVENTION_SUPPORTED",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.13
+  },
+  {
+   "bundle": "mod1b-heldout-family-2026-11-29",
+   "seal": "OMEGA-000000979",
+   "listing": "MANIFEST.json",
+   "files_verified": 5,
+   "verifier": "verify_mod1b_offline.py",
+   "tail": "verdict: TRANSFER_NOT_SUPPORTED",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.12
+  },
+  {
+   "bundle": "mod1c-heldout-family-hint-2026-11-29",
+   "seal": "OMEGA-000000981",
+   "listing": "MANIFEST.json",
+   "files_verified": 5,
+   "verifier": "verify_mod1c_offline.py",
+   "tail": "verdict: TRANSFER_NOT_SUPPORTED",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.11
+  },
+  {
+   "bundle": "model-rsi-1-real-llm-discovery-2026-12-01",
+   "seal": "OMEGA-000001567",
+   "listing": "MANIFEST.json",
+   "files_verified": 9,
+   "verifier": "verify_model_rsi_1_offline.py",
+   "tail": "19/19 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.08
+  },
+  {
+   "bundle": "model-rsi-1b-real-llm-discovery-2026-12-01",
+   "seal": "OMEGA-000001568",
+   "listing": "MANIFEST.json",
+   "files_verified": 9,
+   "verifier": "verify_model_rsi_1b_offline.py",
+   "tail": "19/19 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.08
+  },
+  {
+   "bundle": "mth1-methodology-selection-2026-11-29",
+   "seal": "OMEGA-000000959",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_mth1_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.08
+  },
+  {
+   "bundle": "mth2-corrected-equal-budget-2026-11-29",
+   "seal": "OMEGA-000000963",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_mth2_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.08
+  },
+  {
+   "bundle": "oec-open-ended-composition-2026-11-29",
+   "seal": "OMEGA-000000897",
+   "listing": "MANIFEST.json",
+   "files_verified": 9,
+   "verifier": "verify_oec_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.08
+  },
+  {
+   "bundle": "oec2-top-k-composition-2026-11-29",
+   "seal": "OMEGA-000000899",
+   "listing": "MANIFEST.json",
+   "files_verified": 9,
+   "verifier": "verify_oec2_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.09
+  },
+  {
+   "bundle": "oid-organism-integrity-2026-11-28",
+   "seal": "OMEGA-000000769",
+   "listing": "MANIFEST.json",
+   "files_verified": 6,
+   "verifier": "verify_oid_offline.py",
+   "tail": "58/58 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.11
+  },
+  {
+   "bundle": "p16-real-traffic-ap-2026-11-30",
+   "seal": "OMEGA-000000986",
+   "listing": "MANIFEST.json",
+   "files_verified": 2,
+   "verifier": "verify_offline.py",
+   "tail": "5/5 checks passed - P-16 AP 0.0850 n 3000",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.06
+  },
+  {
+   "bundle": "p17-real-traffic-graded-2026-11-30",
+   "seal": "OMEGA-000000985",
+   "listing": "MANIFEST.json",
+   "files_verified": 2,
+   "verifier": "verify_offline.py",
+   "tail": "5/5 checks passed - P-17 AP 0.0850 n 3000",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.06
+  },
+  {
+   "bundle": "p3-transfer-matrix-2026-11-29",
+   "seal": "OMEGA-000000953",
+   "listing": "MANIFEST.json",
+   "files_verified": 4,
+   "verifier": "verify_tm_offline.py",
+   "tail": "9/9 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.06
+  },
+  {
+   "bundle": "p4-paired-selection-2026-11-29",
+   "seal": "OMEGA-000000955",
+   "listing": "MANIFEST.json",
+   "files_verified": 4,
+   "verifier": "verify_p4_offline.py",
+   "tail": "10/10 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.07
+  },
+  {
+   "bundle": "p5-paired-meta-selection-2026-11-29",
+   "seal": "OMEGA-000000957",
+   "listing": "MANIFEST.json",
+   "files_verified": 4,
+   "verifier": "verify_p5_offline.py",
+   "tail": "9/9 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.06
+  },
+  {
+   "bundle": "p6-substrate-transfer-2026-11-29",
+   "seal": "OMEGA-000000960",
+   "listing": "MANIFEST.json",
+   "files_verified": 4,
+   "verifier": "verify_p6_offline.py",
+   "tail": "9/9 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.07
+  },
+  {
+   "bundle": "p7-substrate-powered-2026-11-29",
+   "seal": "OMEGA-000000962",
+   "listing": "MANIFEST.json",
+   "files_verified": 3,
+   "verifier": "verify_p7_offline.py",
+   "tail": "8/8 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.06
+  },
+  {
+   "bundle": "pad-pareto-admission-2026-11-29",
+   "seal": "OMEGA-000000909",
+   "listing": "MANIFEST.json",
+   "files_verified": 5,
+   "verifier": "verify_pad_offline.py",
+   "tail": "217/217 checks; verdict NOT_SUPPORTED",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.22
+  },
+  {
+   "bundle": "pbft-safety-fix-2026-11-24",
+   "seal": "OMEGA-000000157",
+   "listing": "MANIFEST.json",
+   "files_verified": 10,
+   "verifier": "verify_pbft_fix_offline.py",
+   "tail": "11/11 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.09
+  },
+  {
+   "bundle": "pbft-safety-hardening-2026-11-26",
+   "seal": "OMEGA-000000363",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_pbft_hardening_offline.py",
+   "tail": "9/9 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.08
+  },
+  {
+   "bundle": "pds-portfolio-ceiling-2026-11-29",
+   "seal": "OMEGA-000000918",
+   "listing": "MANIFEST.json",
+   "files_verified": 5,
+   "verifier": "verify_pds_offline.py",
+   "tail": "218/218 checks; verdict NOT_SUPPORTED",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.2
+  },
+  {
+   "bundle": "pwr-block-budget-2026-11-30",
+   "seal": "OMEGA-000001069",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_pwr_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.09
+  },
+  {
+   "bundle": "quorum-memory-rsi-2026-11-27",
+   "seal": "OMEGA-000000581",
+   "listing": "MANIFEST.json",
+   "files_verified": 19,
+   "verifier": "verify_qmr_offline.py",
+   "tail": "20/20 checks",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.37
+  },
+  {
+   "bundle": "rbl-repeated-block-2026-11-30",
+   "seal": "OMEGA-000001257",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_rbl_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.1
+  },
+  {
+   "bundle": "rca-rsi-failure-2026-12-01",
+   "seal": "OMEGA-000001560",
+   "listing": "MANIFEST.json",
+   "files_verified": 4,
+   "verifier": "verify_rca_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PARTIAL",
+   "reasons": [
+    "weak_root_covers_first_file_only"
+   ],
+   "seconds": 0.09
+  },
+  {
+   "bundle": "rca1-root-cause-2026-12-01",
+   "seal": "OMEGA-000001572",
+   "listing": "MANIFEST.json",
+   "files_verified": 5,
+   "verifier": "verify_rca1_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.1
+  },
+  {
+   "bundle": "rde-1-recursive-discovery-2026-12-01",
+   "seal": "OMEGA-000001529",
+   "listing": "MANIFEST.json",
+   "files_verified": 12,
+   "verifier": "verify_rde_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.13
+  },
+  {
+   "bundle": "rdl-depth-ladder-2026-12-01",
+   "seal": "OMEGA-000001338",
+   "listing": "MANIFEST.json",
+   "files_verified": 9,
+   "verifier": "verify_rdl_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.34
+  },
+  {
+   "bundle": "repro-kits-omega-inf2-2026-12-01",
+   "seal": "OMEGA-000001570",
+   "listing": "MANIFEST.json",
+   "files_verified": 5,
+   "verifier": "verify_repro_kits_offline.py",
+   "tail": "4/4 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.06
+  },
+  {
+   "bundle": "review-packet-cladder-lev2-2026-11-30",
+   "seal": "OMEGA-000001005",
+   "listing": "MANIFEST.json",
+   "files_verified": 20,
+   "verifier": "verify_packet_offline.py",
+   "tail": "PACKET OK \u2014 both bundles verify from a clean copy; external review is NOT obtained",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 2.15
+  },
+  {
+   "bundle": "rl2d-powered-rep2-2026-12-01",
+   "seal": "OMEGA-000001483",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_rl2rep_offline.py",
+   "tail": "ALL CHECKS PASSED",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.11
+  },
+  {
+   "bundle": "rl2d-powered-replication-2026-12-01",
+   "seal": "OMEGA-000001377",
+   "listing": "MANIFEST.json",
+   "files_verified": 4,
+   "verifier": "verify_rl2p_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 23.54
+  },
+  {
+   "bundle": "ror1-research-organism-2026-12-01",
+   "seal": "OMEGA-000001536",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_leve10_offline.py",
+   "tail": "OK",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 1.57
+  },
+  {
+   "bundle": "ror2-third-visit-2026-12-01",
+   "seal": "OMEGA-000001543",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_leve10b_offline.py",
+   "tail": "OK",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 1.71
+  },
+  {
+   "bundle": "ror3-protocol-ablation-2026-12-01",
+   "seal": "OMEGA-000001558",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_leve10c_offline.py",
+   "tail": "OK",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 1.24
+  },
+  {
+   "bundle": "rse-representation-expansion-2026-11-30",
+   "seal": "OMEGA-000001321",
+   "listing": "MANIFEST.json",
+   "files_verified": 9,
+   "verifier": "verify_ascent_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.15
+  },
+  {
+   "bundle": "rsi-alphabet-expansion-2026-11-30",
+   "seal": "OMEGA-000001315",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_alphabet_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.07
+  },
+  {
+   "bundle": "rsi-ascent-fifth-rung-2026-11-30",
+   "seal": "OMEGA-000001313",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_ascent_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.1
+  },
+  {
+   "bundle": "rsi-depth-100-2026-12-01",
+   "seal": "OMEGA-000001336",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_depth_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.08
+  },
+  {
+   "bundle": "rsi-depth-2c-hybrid-smooth-nonsmooth-2026-12-01",
+   "seal": "OMEGA-000001578",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_rsi_depth_2c_offline.py",
+   "tail": "19/19 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.07
+  },
+  {
+   "bundle": "rsi-depth-k3-2026-12-01",
+   "seal": "OMEGA-000001341",
+   "listing": "MANIFEST.json",
+   "files_verified": 4,
+   "verifier": "verify_k3_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.1
+  },
+  {
+   "bundle": "rsi-evidence-audit-2026-12-01",
+   "seal": "OMEGA-000001495",
+   "listing": "MANIFEST.json",
+   "files_verified": 3,
+   "verifier": "verify_rsi_audit.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.07
+  },
+  {
+   "bundle": "rsi-gen-phase2-2026-12-01",
+   "seal": "OMEGA-000001348",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_gen_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.08
+  },
+  {
+   "bundle": "rsi-k3-exhaustive-2026-12-01",
+   "seal": "OMEGA-000001343",
+   "listing": "MANIFEST.json",
+   "files_verified": 4,
+   "verifier": "verify_k3x_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.09
+  },
+  {
+   "bundle": "rsi-k3-oracle-budget-2026-12-01",
+   "seal": "OMEGA-000001349",
+   "listing": "MANIFEST.json",
+   "files_verified": 4,
+   "verifier": "verify_k3o_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.1
+  },
+  {
+   "bundle": "rsi-ninth-rung-2026-11-30",
+   "seal": "OMEGA-000001320",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_ninth_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.08
+  },
+  {
+   "bundle": "rsi-r6-evidence-2026-12-01",
+   "seal": "OMEGA-000001326",
+   "listing": "MANIFEST.json",
+   "files_verified": 5,
+   "verifier": "verify_r6ev_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.11
+  },
+  {
+   "bundle": "rsi-r6-label-budget-2026-12-01",
+   "seal": "OMEGA-000001337",
+   "listing": "MANIFEST.json",
+   "files_verified": 4,
+   "verifier": "verify_r6b_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.12
+  },
+  {
+   "bundle": "rsi-rl2d-powered-2026-12-01",
+   "seal": "OMEGA-000001493",
+   "listing": "MANIFEST.json",
+   "files_verified": 3,
+   "verifier": "verify_rl2p_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.09
+  },
+  {
+   "bundle": "rsi-rung6-mechanistic-2026-12-01",
+   "seal": "OMEGA-000001324",
+   "listing": "MANIFEST.json",
+   "files_verified": 5,
+   "verifier": "verify_rung6_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.12
+  },
+  {
+   "bundle": "rsi-rungs-2b-validated-rungs-2026-12-01",
+   "seal": "OMEGA-000001555",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_rsi_rungs_2b_offline.py",
+   "tail": "19/19 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.08
+  },
+  {
+   "bundle": "rsi-rungs-sixth-2026-11-30",
+   "seal": "OMEGA-000001318",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_rungs_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.12
+  },
+  {
+   "bundle": "rsi-twelfth-independent-2026-12-01",
+   "seal": "OMEGA-000001323",
+   "listing": "MANIFEST.json",
+   "files_verified": 6,
+   "verifier": "verify_twelfth_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.11
+  },
+  {
+   "bundle": "rsi-twelfth-rung-2026-11-30",
+   "seal": "OMEGA-000001322",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_twelfth_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.09
+  },
+  {
+   "bundle": "rsib-powered-meta-2026-11-30",
+   "seal": "OMEGA-000001008",
+   "listing": "MANIFEST.json",
+   "files_verified": 2,
+   "verifier": "verify_offline.py",
+   "tail": "6/6 \u00b7 verdict INFORMATIVE_NULL effect 0.0066 mde 0.0172",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.08
+  },
+  {
+   "bundle": "rtr-waste-router-2026-11-30",
+   "seal": "OMEGA-000001033",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_rtr_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.47
+  },
+  {
+   "bundle": "rvp-reviewer-packet-2026-11-29",
+   "seal": "OMEGA-000000846",
+   "listing": "MANIFEST.json",
+   "files_verified": 125,
+   "verifier": "verify_rvp_offline.py",
+   "tail": "FDC OK: 5 members, 4 supported, 1 preserved negative",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 11.49
+  },
+  {
+   "bundle": "rwt-1-real-world-transfer-2026-12-01",
+   "seal": "OMEGA-000001566",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_rwt_1_offline.py",
+   "tail": "19/19 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.09
+  },
+  {
+   "bundle": "samp1-sample-frontier-2026-11-29",
+   "seal": "OMEGA-000000920",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_samp1_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.08
+  },
+  {
+   "bundle": "scope-signed-call-2026-11-29",
+   "seal": "OMEGA-000000864",
+   "listing": "MANIFEST.json",
+   "files_verified": 4,
+   "verifier": "verify_scope_offline.py",
+   "tail": "verdict SIGNED_CALL_SCOPE_VERIFIED",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.07
+  },
+  {
+   "bundle": "shared-memory-rsi-2026-11-27",
+   "seal": "OMEGA-000000557",
+   "listing": "MANIFEST.json",
+   "files_verified": 19,
+   "verifier": "verify_smr_offline.py",
+   "tail": "19/19 checks",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.19
+  },
+  {
+   "bundle": "shared-memory-rsi-borrow-2026-11-27",
+   "seal": "OMEGA-000000568",
+   "listing": "MANIFEST.json",
+   "files_verified": 17,
+   "verifier": "verify_smrb_offline.py",
+   "tail": "18/18 checks",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.25
+  },
+  {
+   "bundle": "sml-2-superorganism-loop-efficiency-2026-12-01",
+   "seal": "OMEGA-000001561",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_sml_2_offline.py",
+   "tail": "19/19 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.19
+  },
+  {
+   "bundle": "sml-superorganism-loop-2026-11-30",
+   "seal": "OMEGA-000001339",
+   "listing": "MANIFEST.json",
+   "files_verified": 4,
+   "verifier": "verify_sml_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.24
+  },
+  {
+   "bundle": "soo-self-originating-2026-11-29",
+   "seal": "OMEGA-000000896",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_soo_offline.py",
+   "tail": "SOO verifier: 75/75",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 1.98
+  },
+  {
+   "bundle": "vista-1-search-prior-2026-12-01",
+   "seal": "OMEGA-000001526",
+   "listing": "MANIFEST.json",
+   "files_verified": 9,
+   "verifier": "verify_vista_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.1
   },
   {
    "bundle": "xir-clean-room-replication-2026-11-30",
-   "omega_seal": "OMEGA-000001325",
-   "merkle_root_matches_seal": true,
-   "manifest": "MANIFEST.json",
-   "files_hashed": 7,
-   "hash_mismatch": [],
+   "seal": "OMEGA-000001325",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
    "verifier": "verify_xir_offline.py",
-   "verifier_ok": true,
-   "tail": [
-    "0 failed check(s)"
-   ],
-   "pass": true,
-   "missing": [],
-   "seconds": 0.69
+   "tail": "0 failed check(s)",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 2.53
   }
  ]
 }
