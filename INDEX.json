@@ -2,9 +2,9 @@
  {
   "bundle": "arcx2-object-centric-2026-12-02",
   "repo": "cain-42-rsi-evidence",
-  "seal": "OMEGA-000001659",
-  "sealed_at": "2026-12-02T22:50:29Z",
-  "sealed_merkle_root": "39b9fb08c1c11740e00a9e344454b27157af83a9491a836ef47570734d0f875a",
+  "seal": "OMEGA-000002089",
+  "sealed_at": "2026-12-08T05:12:20Z",
+  "sealed_merkle_root": "manifest-sha256:1146ab08114a6e04dd1357a13f0a5df69507a49c5f33b4a34a39f7bee307ad30",
   "current_root_matches_seal": true,
   "files": 11,
   "live_url": "https://clawx.click/evidence/arcx2-object-centric-2026-12-02/"
@@ -122,9 +122,9 @@
  {
   "bundle": "rca-rsi-failure-2026-12-01",
   "repo": "cain-42-rsi-evidence",
-  "seal": "OMEGA-000001560",
-  "sealed_at": "2026-12-01T16:01:04Z",
-  "sealed_merkle_root": "e777036987c2f1c9ccde615765febe0350904ec038590614863adb5686d51629",
+  "seal": "OMEGA-000002093",
+  "sealed_at": "2026-12-08T05:17:17Z",
+  "sealed_merkle_root": "manifest-sha256:d7c82585dc535d573608664675bb16995f9d50f9f66e7a8613e161206e81c317",
   "current_root_matches_seal": true,
   "files": 7,
   "live_url": "https://clawx.click/evidence/rca-rsi-failure-2026-12-01/"
@@ -192,9 +192,9 @@
  {
   "bundle": "arcx-color-role-2026-12-01",
   "repo": "cain-42-rsi-evidence",
-  "seal": "OMEGA-000001546",
-  "sealed_at": "2026-12-01T15:43:27Z",
-  "sealed_merkle_root": "437c2be185bebe822582379cce946735d0ebc4149f72b8dbb9350e54ef97d89c",
+  "seal": "OMEGA-000002092",
+  "sealed_at": "2026-12-08T05:16:04Z",
+  "sealed_merkle_root": "manifest-sha256:bcf97597a62142f8b4ce3dcfca98ff087c5b0d27305c58e1cf0b68ec135ad5b3",
   "current_root_matches_seal": true,
   "files": 12,
   "live_url": "https://clawx.click/evidence/arcx-color-role-2026-12-01/"

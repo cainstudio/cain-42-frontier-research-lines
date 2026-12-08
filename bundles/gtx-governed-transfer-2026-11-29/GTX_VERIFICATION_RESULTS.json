@@ -1,8 +1,8 @@
 {
  "schema": "cain42.gtx.verify.v1",
  "ok": true,
- "checks_passed": 36,
- "checks_total": 36,
+ "checks_passed": 37,
+ "checks_total": 37,
  "verdict_recomputed": "GOVERNED_TRANSFER_SUPPORTED",
  "hypotheses_recomputed": {
   "H1_transfer": "SUPPORTED",
@@ -194,6 +194,11 @@
    "check": "replication.no_authority_entries",
    "ok": true,
    "detail": ""
+  },
+  {
+   "check": "engine_spotcheck_matches",
+   "ok": true,
+   "detail": "{\"cell\": {\"salt\": \"primary\", \"target\": \"cainstudio.online\", \"n\": 64, \"seed\": 0, \"arm\": \"SHARED\"}, \"recomputed\": {\"logloss\": 0.27915, \"auc\": 0.878888}, \"exported\": {\"logloss\": 0.27915, \"auc\": 0.878888}, \"match\": true}"
   }
  ]
 }

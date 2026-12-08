@@ -4,43 +4,39 @@
   "kit": "2.1.0",
   "mode": "full",
   "bundles": 110,
-  "PASS": 103,
-  "PARTIAL": 3,
+  "PASS": 107,
+  "PARTIAL": 0,
   "UNSUPPORTED": 2,
   "BLOCKED": 0,
-  "FAIL": 2,
-  "verifiers_run_ok": 106,
+  "FAIL": 1,
+  "verifiers_run_ok": 107,
   "ledger": "verified",
   "python": "3.14.4"
  },
  "results": [
   {
    "bundle": "arcx-color-role-2026-12-01",
-   "seal": "OMEGA-000001546",
+   "seal": "OMEGA-000002092",
    "listing": "MANIFEST.json",
    "files_verified": 8,
    "verifier": "verify_arcx_offline.py",
    "tail": "}",
    "verifier_state": "ok",
-   "state": "PARTIAL",
-   "reasons": [
-    "weak_root_covers_first_file_only"
-   ],
-   "seconds": 0.21
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 1.14
   },
   {
    "bundle": "arcx2-object-centric-2026-12-02",
-   "seal": "OMEGA-000001659",
+   "seal": "OMEGA-000002089",
    "listing": "MANIFEST.json",
    "files_verified": 7,
    "verifier": "verify_arcx2_offline.py",
    "tail": "}",
    "verifier_state": "ok",
-   "state": "PARTIAL",
-   "reasons": [
-    "weak_root_covers_first_file_only"
-   ],
-   "seconds": 0.27
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 1.13
   },
   {
    "bundle": "cladder-full-1-2026-11-30",
@@ -52,7 +48,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.23
+   "seconds": 1.11
   },
   {
    "bundle": "clt-2-open-world-cross-lineage-2026-12-01",
@@ -64,7 +60,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.19
+   "seconds": 0.55
   },
   {
    "bundle": "clt-2b-residual-gate-transfer-2026-12-01",
@@ -76,7 +72,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.13
+   "seconds": 0.57
   },
   {
    "bundle": "clt-cross-lineage-transfer-2026-11-30",
@@ -88,7 +84,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.21
+   "seconds": 0.68
   },
   {
    "bundle": "e95-recursive-intelligence-2026-11-18",
@@ -100,7 +96,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.1
+   "seconds": 0.35
   },
   {
    "bundle": "eg-docket-2026-11-30",
@@ -112,7 +108,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.13
+   "seconds": 0.46
   },
   {
    "bundle": "evidence-genesis-corpus-2026-11-29",
@@ -124,7 +120,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.16
+   "seconds": 0.39
   },
   {
    "bundle": "fdy-open-world-foundry-2026-11-29",
@@ -136,7 +132,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.41
+   "seconds": 1.41
   },
   {
    "bundle": "frj-research-judgment-2026-11-29",
@@ -151,7 +147,7 @@
     "verifier_exit_1"
    ],
    "published_explanation": "two files were added after sealing; its verifier requires the exact sealed file set",
-   "seconds": 26.03
+   "seconds": 52.86
   },
   {
    "bundle": "genesis2-pure-rsi-2026-11-29",
@@ -163,7 +159,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.21
+   "seconds": 0.68
   },
   {
    "bundle": "gfs-algebraic-improver-2026-12-01",
@@ -175,7 +171,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 2.63
+   "seconds": 7.88
   },
   {
    "bundle": "gmz-assurance-succession-2026-11-29",
@@ -187,22 +183,19 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.12
+   "seconds": 0.4
   },
   {
    "bundle": "gtx-governed-transfer-2026-11-29",
    "seal": "OMEGA-000000872",
    "listing": "MANIFEST.json",
-   "files_verified": 13,
+   "files_verified": 14,
    "verifier": "verify_gtx_offline.py",
-   "verifier_state": "not_run_integrity_failed",
-   "state": "FAIL",
-   "reasons": [
-    "changed:GTX_VERIFICATION_RESULTS.json",
-    "content_differs_from_ledger"
-   ],
-   "published_explanation": "GTX_VERIFICATION_RESULTS.json was regenerated after sealing",
-   "seconds": 0.01
+   "tail": "{\"ok\": true, \"checks_passed\": 36, \"checks_total\": 36, \"verdict_recomputed\": \"GOVERNED_TRANSFER_SUPPORTED\"}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 3.65
   },
   {
    "bundle": "hpx-operator-headroom-2026-11-30",
@@ -214,7 +207,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 1.03
+   "seconds": 3.03
   },
   {
    "bundle": "ice-intelligence-compounding-2026-11-29",
@@ -226,7 +219,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 25.73
+   "seconds": 50.94
   },
   {
    "bundle": "ice2-heterogeneous-portfolio-2026-11-29",
@@ -240,7 +233,7 @@
    "reasons": [
     "verifier_imports_withheld_code:cain"
    ],
-   "seconds": 0.18
+   "seconds": 0.79
   },
   {
    "bundle": "ice3-three-paradigm-2026-11-29",
@@ -254,7 +247,7 @@
    "reasons": [
     "verifier_imports_withheld_code:cain"
    ],
-   "seconds": 0.1
+   "seconds": 0.75
   },
   {
    "bundle": "iocp-intelligence-operations-2026-11-29",
@@ -266,7 +259,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.13
+   "seconds": 0.44
   },
   {
    "bundle": "iocp2-benchmark-reproduction-2026-11-29",
@@ -278,7 +271,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.62
+   "seconds": 1.32
   },
   {
    "bundle": "iocp3-governed-campaign-2026-11-29",
@@ -290,7 +283,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 1.06
+   "seconds": 1.99
   },
   {
    "bundle": "k3-2-identifiability-breakthrough-2026-12-01",
@@ -302,7 +295,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.08
+   "seconds": 0.18
   },
   {
    "bundle": "ler1-level-e-replication-2026-12-01",
@@ -314,7 +307,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.1
+   "seconds": 0.3
   },
   {
    "bundle": "ler2-cost-of-discovery-2026-12-01",
@@ -326,7 +319,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.11
+   "seconds": 0.31
   },
   {
    "bundle": "ler3-level-e-docket-2026-12-01",
@@ -338,7 +331,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.1
+   "seconds": 0.21
   },
   {
    "bundle": "lex-lineage-exchange-2026-11-29",
@@ -350,7 +343,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.33
+   "seconds": 1.08
   },
   {
    "bundle": "lex1-recursive-process-2026-12-01",
@@ -362,7 +355,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.1
+   "seconds": 0.48
   },
   {
    "bundle": "lex2-induced-divergence-2026-11-29",
@@ -374,7 +367,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.32
+   "seconds": 0.82
   },
   {
    "bundle": "lex3-fidelity-falsification-2026-12-01",
@@ -386,7 +379,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.09
+   "seconds": 0.11
   },
   {
    "bundle": "lrl-lineage-relay-2026-12-01",
@@ -398,7 +391,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.08
+   "seconds": 0.1
   },
   {
    "bundle": "lse-registry-lease-2026-11-28",
@@ -410,7 +403,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 27.58
+   "seconds": 56.98
   },
   {
    "bundle": "lve10-gate-calibration-2026-12-01",
@@ -422,7 +415,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.89
+   "seconds": 2.52
   },
   {
    "bundle": "lve11-operator-supply-2026-12-01",
@@ -434,7 +427,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.74
+   "seconds": 1.81
   },
   {
    "bundle": "lve12-frontier-acquisition-2026-12-01",
@@ -446,7 +439,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.76
+   "seconds": 2.25
   },
   {
    "bundle": "lve7-nonfixed-level-e-2026-12-01",
@@ -458,7 +451,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.1
+   "seconds": 0.15
   },
   {
    "bundle": "lve8-grammar-level-e-2026-12-01",
@@ -470,7 +463,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.09
+   "seconds": 0.43
   },
   {
    "bundle": "lve9-compounding-process-2026-12-01",
@@ -482,7 +475,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.93
+   "seconds": 3.02
   },
   {
    "bundle": "mal-2-auto-mechanism-discovery-2026-12-01",
@@ -494,7 +487,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.1
+   "seconds": 0.35
   },
   {
    "bundle": "mal-mechanism-library-2026-12-01",
@@ -506,7 +499,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.08
+   "seconds": 0.36
   },
   {
    "bundle": "mec1-mechanism-class-2026-11-29",
@@ -518,7 +511,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.08
+   "seconds": 0.43
   },
   {
    "bundle": "mfo-frontier-organism-2026-11-29",
@@ -530,7 +523,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.12
+   "seconds": 0.6
   },
   {
    "bundle": "mgt-materiality-gate-2026-12-01",
@@ -542,7 +535,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.26
+   "seconds": 0.56
   },
   {
    "bundle": "mod1-model-primitive-invention-2026-11-29",
@@ -554,7 +547,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.13
+   "seconds": 0.14
   },
   {
    "bundle": "mod1b-heldout-family-2026-11-29",
@@ -566,7 +559,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.12
+   "seconds": 0.24
   },
   {
    "bundle": "mod1c-heldout-family-hint-2026-11-29",
@@ -578,7 +571,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.11
+   "seconds": 0.41
   },
   {
    "bundle": "model-rsi-1-real-llm-discovery-2026-12-01",
@@ -590,7 +583,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.08
+   "seconds": 0.35
   },
   {
    "bundle": "model-rsi-1b-real-llm-discovery-2026-12-01",
@@ -602,7 +595,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.08
+   "seconds": 0.33
   },
   {
    "bundle": "mth1-methodology-selection-2026-11-29",
@@ -614,7 +607,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.08
+   "seconds": 0.31
   },
   {
    "bundle": "mth2-corrected-equal-budget-2026-11-29",
@@ -626,7 +619,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.08
+   "seconds": 0.3
   },
   {
    "bundle": "oec-open-ended-composition-2026-11-29",
@@ -638,7 +631,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.08
+   "seconds": 0.34
   },
   {
    "bundle": "oec2-top-k-composition-2026-11-29",
@@ -650,7 +643,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.09
+   "seconds": 0.25
   },
   {
    "bundle": "oid-organism-integrity-2026-11-28",
@@ -662,7 +655,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.11
+   "seconds": 0.31
   },
   {
    "bundle": "p16-real-traffic-ap-2026-11-30",
@@ -674,7 +667,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.06
+   "seconds": 0.16
   },
   {
    "bundle": "p17-real-traffic-graded-2026-11-30",
@@ -686,7 +679,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.06
+   "seconds": 0.18
   },
   {
    "bundle": "p3-transfer-matrix-2026-11-29",
@@ -698,7 +691,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.06
+   "seconds": 0.23
   },
   {
    "bundle": "p4-paired-selection-2026-11-29",
@@ -710,7 +703,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.07
+   "seconds": 0.25
   },
   {
    "bundle": "p5-paired-meta-selection-2026-11-29",
@@ -722,7 +715,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.06
+   "seconds": 0.2
   },
   {
    "bundle": "p6-substrate-transfer-2026-11-29",
@@ -734,7 +727,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.07
+   "seconds": 0.22
   },
   {
    "bundle": "p7-substrate-powered-2026-11-29",
@@ -746,7 +739,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.06
+   "seconds": 0.19
   },
   {
    "bundle": "pad-pareto-admission-2026-11-29",
@@ -758,7 +751,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.22
+   "seconds": 0.73
   },
   {
    "bundle": "pbft-safety-fix-2026-11-24",
@@ -770,7 +763,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.09
+   "seconds": 0.26
   },
   {
    "bundle": "pbft-safety-hardening-2026-11-26",
@@ -782,7 +775,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.08
+   "seconds": 0.22
   },
   {
    "bundle": "pds-portfolio-ceiling-2026-11-29",
@@ -794,7 +787,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.2
+   "seconds": 1.01
   },
   {
    "bundle": "pwr-block-budget-2026-11-30",
@@ -806,7 +799,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.09
+   "seconds": 0.51
   },
   {
    "bundle": "quorum-memory-rsi-2026-11-27",
@@ -818,7 +811,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.37
+   "seconds": 1.45
   },
   {
    "bundle": "rbl-repeated-block-2026-11-30",
@@ -830,21 +823,19 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.1
+   "seconds": 0.43
   },
   {
    "bundle": "rca-rsi-failure-2026-12-01",
-   "seal": "OMEGA-000001560",
+   "seal": "OMEGA-000002093",
    "listing": "MANIFEST.json",
    "files_verified": 4,
    "verifier": "verify_rca_offline.py",
    "tail": "}",
    "verifier_state": "ok",
-   "state": "PARTIAL",
-   "reasons": [
-    "weak_root_covers_first_file_only"
-   ],
-   "seconds": 0.09
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.46
   },
   {
    "bundle": "rca1-root-cause-2026-12-01",
@@ -856,7 +847,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.1
+   "seconds": 0.31
   },
   {
    "bundle": "rde-1-recursive-discovery-2026-12-01",
@@ -868,7 +859,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.13
+   "seconds": 0.6
   },
   {
    "bundle": "rdl-depth-ladder-2026-12-01",
@@ -880,7 +871,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.34
+   "seconds": 0.49
   },
   {
    "bundle": "repro-kits-omega-inf2-2026-12-01",
@@ -892,7 +883,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.06
+   "seconds": 0.35
   },
   {
    "bundle": "review-packet-cladder-lev2-2026-11-30",
@@ -904,7 +895,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 2.15
+   "seconds": 4.51
   },
   {
    "bundle": "rl2d-powered-rep2-2026-12-01",
@@ -916,7 +907,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.11
+   "seconds": 0.45
   },
   {
    "bundle": "rl2d-powered-replication-2026-12-01",
@@ -928,7 +919,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 23.54
+   "seconds": 30.54
   },
   {
    "bundle": "ror1-research-organism-2026-12-01",
@@ -940,7 +931,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 1.57
+   "seconds": 3.32
   },
   {
    "bundle": "ror2-third-visit-2026-12-01",
@@ -952,7 +943,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 1.71
+   "seconds": 3.39
   },
   {
    "bundle": "ror3-protocol-ablation-2026-12-01",
@@ -964,7 +955,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 1.24
+   "seconds": 2.51
   },
   {
    "bundle": "rse-representation-expansion-2026-11-30",
@@ -976,7 +967,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.15
+   "seconds": 0.39
   },
   {
    "bundle": "rsi-alphabet-expansion-2026-11-30",
@@ -988,7 +979,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.07
+   "seconds": 0.21
   },
   {
    "bundle": "rsi-ascent-fifth-rung-2026-11-30",
@@ -1000,7 +991,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.1
+   "seconds": 0.29
   },
   {
    "bundle": "rsi-depth-100-2026-12-01",
@@ -1012,7 +1003,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.08
+   "seconds": 0.25
   },
   {
    "bundle": "rsi-depth-2c-hybrid-smooth-nonsmooth-2026-12-01",
@@ -1024,7 +1015,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.07
+   "seconds": 0.2
   },
   {
    "bundle": "rsi-depth-k3-2026-12-01",
@@ -1036,7 +1027,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.1
+   "seconds": 0.23
   },
   {
    "bundle": "rsi-evidence-audit-2026-12-01",
@@ -1048,7 +1039,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.07
+   "seconds": 0.18
   },
   {
    "bundle": "rsi-gen-phase2-2026-12-01",
@@ -1060,7 +1051,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.08
+   "seconds": 0.21
   },
   {
    "bundle": "rsi-k3-exhaustive-2026-12-01",
@@ -1072,7 +1063,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.09
+   "seconds": 0.24
   },
   {
    "bundle": "rsi-k3-oracle-budget-2026-12-01",
@@ -1084,7 +1075,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.1
+   "seconds": 0.25
   },
   {
    "bundle": "rsi-ninth-rung-2026-11-30",
@@ -1096,7 +1087,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.08
+   "seconds": 0.23
   },
   {
    "bundle": "rsi-r6-evidence-2026-12-01",
@@ -1108,7 +1099,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.11
+   "seconds": 0.28
   },
   {
    "bundle": "rsi-r6-label-budget-2026-12-01",
@@ -1120,7 +1111,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.12
+   "seconds": 0.27
   },
   {
    "bundle": "rsi-rl2d-powered-2026-12-01",
@@ -1132,7 +1123,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.09
+   "seconds": 0.33
   },
   {
    "bundle": "rsi-rung6-mechanistic-2026-12-01",
@@ -1144,7 +1135,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.12
+   "seconds": 0.36
   },
   {
    "bundle": "rsi-rungs-2b-validated-rungs-2026-12-01",
@@ -1156,7 +1147,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.08
+   "seconds": 0.21
   },
   {
    "bundle": "rsi-rungs-sixth-2026-11-30",
@@ -1168,7 +1159,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.12
+   "seconds": 0.27
   },
   {
    "bundle": "rsi-twelfth-independent-2026-12-01",
@@ -1180,7 +1171,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.11
+   "seconds": 0.27
   },
   {
    "bundle": "rsi-twelfth-rung-2026-11-30",
@@ -1192,7 +1183,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.09
+   "seconds": 0.15
   },
   {
    "bundle": "rsib-powered-meta-2026-11-30",
@@ -1204,7 +1195,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.08
+   "seconds": 0.34
   },
   {
    "bundle": "rtr-waste-router-2026-11-30",
@@ -1216,7 +1207,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.47
+   "seconds": 0.51
   },
   {
    "bundle": "rvp-reviewer-packet-2026-11-29",
@@ -1228,7 +1219,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 11.49
+   "seconds": 22.43
   },
   {
    "bundle": "rwt-1-real-world-transfer-2026-12-01",
@@ -1240,7 +1231,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.09
+   "seconds": 0.18
   },
   {
    "bundle": "samp1-sample-frontier-2026-11-29",
@@ -1252,7 +1243,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.08
+   "seconds": 0.15
   },
   {
    "bundle": "scope-signed-call-2026-11-29",
@@ -1264,7 +1255,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.07
+   "seconds": 0.13
   },
   {
    "bundle": "shared-memory-rsi-2026-11-27",
@@ -1276,7 +1267,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.19
+   "seconds": 0.26
   },
   {
    "bundle": "shared-memory-rsi-borrow-2026-11-27",
@@ -1288,7 +1279,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.25
+   "seconds": 0.18
   },
   {
    "bundle": "sml-2-superorganism-loop-efficiency-2026-12-01",
@@ -1300,7 +1291,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.19
+   "seconds": 0.12
   },
   {
    "bundle": "sml-superorganism-loop-2026-11-30",
@@ -1312,7 +1303,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.24
+   "seconds": 0.46
   },
   {
    "bundle": "soo-self-originating-2026-11-29",
@@ -1324,7 +1315,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 1.98
+   "seconds": 5.08
   },
   {
    "bundle": "vista-1-search-prior-2026-12-01",
@@ -1336,7 +1327,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 0.1
+   "seconds": 0.34
   },
   {
    "bundle": "xir-clean-room-replication-2026-11-30",
@@ -1348,7 +1339,7 @@
    "verifier_state": "ok",
    "state": "PASS",
    "reasons": [],
-   "seconds": 2.53
+   "seconds": 5.87
   }
  ]
 }

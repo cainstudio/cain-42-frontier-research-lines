@@ -22,17 +22,13 @@ v/bin/python verify_all.py               # quick: integrity checks; a skipped ve
 
 For each bundle, `verify_all.py` checks the OMEGA seal's Ed25519 signature, recomputes the Merkle root inside that seal, hashes every file, compares all names and bytes with a signed content ledger, and runs the bundle's own verifier on a clean copy. Exit code 0 means every bundle passed; 1 means a check failed; 2 means something was not checked.
 
-**Our own full run: 103 of 110 PASS, 2 FAIL, 3 PARTIAL, 2 UNSUPPORTED, 0 BLOCKED** (`REFERENCE_RESULTS.json`).
+**Our own full run: 107 of 110 PASS, 1 FAIL, 0 PARTIAL, 2 UNSUPPORTED, 0 BLOCKED** (`REFERENCE_RESULTS.json`).
 
 | Not a PASS | State | Why |
 |---|---|---|
-| `arcx-color-role-2026-12-01` | PARTIAL | weak_root_covers_first_file_only |
-| `arcx2-object-centric-2026-12-02` | PARTIAL | weak_root_covers_first_file_only |
 | `frj-research-judgment-2026-11-29` | FAIL | two files were added after sealing; its verifier requires the exact sealed file set |
-| `gtx-governed-transfer-2026-11-29` | FAIL | GTX_VERIFICATION_RESULTS.json was regenerated after sealing |
 | `ice2-heterogeneous-portfolio-2026-11-29` | UNSUPPORTED | verifier_imports_withheld_code:cain |
 | `ice3-three-paradigm-2026-11-29` | UNSUPPORTED | verifier_imports_withheld_code:cain |
-| `rca-rsi-failure-2026-12-01` | PARTIAL | weak_root_covers_first_file_only |
 
 PASS means the published records are intact and internally consistent. It does not re-run the experiments and is not a third-party review: the seals, ledger, verifiers and this script all come from CAIN-42.
 
@@ -40,7 +36,7 @@ PASS means the published records are intact and internally consistent. It does n
 
 | Bundle | OMEGA seal | Sealed |
 |---|---|---|
-| [`arcx2-object-centric-2026-12-02`](bundles/arcx2-object-centric-2026-12-02/) | OMEGA-000001659 | 2026-12-02 |
+| [`arcx2-object-centric-2026-12-02`](bundles/arcx2-object-centric-2026-12-02/) | OMEGA-000002089 (replaces 1659) | 2026-12-08 |
 | [`rsi-depth-2c-hybrid-smooth-nonsmooth-2026-12-01`](bundles/rsi-depth-2c-hybrid-smooth-nonsmooth-2026-12-01/) | OMEGA-000001578 | 2026-12-01 |
 | [`clt-2b-residual-gate-transfer-2026-12-01`](bundles/clt-2b-residual-gate-transfer-2026-12-01/) | OMEGA-000001577 | 2026-12-01 |
 | [`lex3-fidelity-falsification-2026-12-01`](bundles/lex3-fidelity-falsification-2026-12-01/) | OMEGA-000001574 | 2026-12-01 |
@@ -52,14 +48,14 @@ PASS means the published records are intact and internally consistent. It does n
 | [`rwt-1-real-world-transfer-2026-12-01`](bundles/rwt-1-real-world-transfer-2026-12-01/) | OMEGA-000001566 | 2026-12-01 |
 | [`k3-2-identifiability-breakthrough-2026-12-01`](bundles/k3-2-identifiability-breakthrough-2026-12-01/) | OMEGA-000001562 | 2026-12-01 |
 | [`sml-2-superorganism-loop-efficiency-2026-12-01`](bundles/sml-2-superorganism-loop-efficiency-2026-12-01/) | OMEGA-000001561 | 2026-12-01 |
-| [`rca-rsi-failure-2026-12-01`](bundles/rca-rsi-failure-2026-12-01/) | OMEGA-000001560 | 2026-12-01 |
+| [`rca-rsi-failure-2026-12-01`](bundles/rca-rsi-failure-2026-12-01/) | OMEGA-000002093 (replaces 1560) | 2026-12-08 |
 | [`clt-2-open-world-cross-lineage-2026-12-01`](bundles/clt-2-open-world-cross-lineage-2026-12-01/) | OMEGA-000001559 | 2026-12-01 |
 | [`ror3-protocol-ablation-2026-12-01`](bundles/ror3-protocol-ablation-2026-12-01/) | OMEGA-000001558 | 2026-12-01 |
 | [`mal-2-auto-mechanism-discovery-2026-12-01`](bundles/mal-2-auto-mechanism-discovery-2026-12-01/) | OMEGA-000001556 | 2026-12-01 |
 | [`rsi-rungs-2b-validated-rungs-2026-12-01`](bundles/rsi-rungs-2b-validated-rungs-2026-12-01/) | OMEGA-000001555 | 2026-12-01 |
 | [`lve11-operator-supply-2026-12-01`](bundles/lve11-operator-supply-2026-12-01/) | OMEGA-000001552 | 2026-12-01 |
 | [`ler3-level-e-docket-2026-12-01`](bundles/ler3-level-e-docket-2026-12-01/) | OMEGA-000001548 | 2026-12-01 |
-| [`arcx-color-role-2026-12-01`](bundles/arcx-color-role-2026-12-01/) | OMEGA-000001546 | 2026-12-01 |
+| [`arcx-color-role-2026-12-01`](bundles/arcx-color-role-2026-12-01/) | OMEGA-000002092 (replaces 1546) | 2026-12-08 |
 | [`lve10-gate-calibration-2026-12-01`](bundles/lve10-gate-calibration-2026-12-01/) | OMEGA-000001545 | 2026-12-01 |
 | [`ror2-third-visit-2026-12-01`](bundles/ror2-third-visit-2026-12-01/) | OMEGA-000001543 | 2026-12-01 |
 | [`ler2-cost-of-discovery-2026-12-01`](bundles/ler2-cost-of-discovery-2026-12-01/) | OMEGA-000001539 | 2026-12-01 |
